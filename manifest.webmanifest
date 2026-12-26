@@ -1,0 +1,51 @@
+{
+ "name": "Gündemlik",
+ "short_name": "Gündemlik",
+ "description": "Günün haberleri, her sabah tek yerde.",
+ "lang": "tr",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#d0021b",
+ "theme_color": "#d0021b",
+ "categories": [
+  "news"
+ ],
+ "icons": [
+  {
+   "src": "simge/192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "simge/192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "simge/512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "simge/512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Günün özeti",
+   "url": "./#ozet"
+  },
+  {
+   "name": "Kaydettiklerim",
+   "url": "./#kayitli"
+  }
+ ]
+}
