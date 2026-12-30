@@ -1,7 +1,7 @@
 {
- "baski": "2026-12-28",
- "tarih": "28 Aralık 2026, Pazartesi",
- "guncelleme": "20.40",
+ "baski": "2026-12-31",
+ "tarih": "31 Aralık 2026, Perşembe",
+ "guncelleme": "00.26",
  "kategoriler": [
   "Türkiye",
   "Siyaset",
@@ -16,46 +16,716 @@
  ],
  "haberler": [
   {
-   "id": "kuba",
-   "kat": "Dünya",
+   "id": "s400",
+   "kat": "Türkiye",
    "onem": 3,
-   "b": "ABD Küba'yı vurdu, Havana ilişkileri kesti",
-   "o": "Trump, başkentte bir askerî tesis ile tersanenin yok edildiğini söyledi. Küba bir kişinin yaralandığını açıkladı.",
-   "ne": "Trump, 28 Aralık'taki saldırının Küba'nın saldırı amaçlı insansız hava aracı ve füze programını hedef aldığını savundu. Küba lideri Diaz-Canel bu iddiayı yalanladı, ordunun savaşa hazır olduğunu bildirdi. Küba Dışişleri Bakanı, ABD ile diplomatik ilişkileri kestiklerini duyurdu.",
-   "neden": "Washington'ın silah iddiası bağımsız kaynaklarca doğrulanmadı. BBC'ye konuşan bir uzmana göre görüntülerdeki araçlar basit teknolojiye sahip.",
+   "b": "S-400'ler Türkiye'den ayrıldı",
+   "o": "Millî Savunma Bakanlığı füzelerin artık ülkede olmadığını açıkladı ama nereye gittiğini söylemedi.",
+   "ne": "Bakanlık, Rus yapımı hava savunma sistemlerinin Türkiye'den çıktığını 30 Aralık'ta duyurdu. Bakan Yaşar Güler, ABD'li mevkidaşı Pete Hegseth'e konuyla ilgili bir mektup gönderdi. Reuters'ın kaynakları daha önce adres olarak Endonezya'yı göstermişti, Endonezya ise bunu yalanlamıştı.",
+   "neden": "Türkiye bu sistemler yüzünden F-35 programından çıkarılmış ve ABD yaptırımlarına uğramıştı.",
    "k": "BBC News Türkçe",
-   "u": "https://www.bbc.com/turkce/articles/cr4gg75nxpyeo",
-   "dev": "Havana",
-   "sira": "Trump, istediği yanıtı alamazsa saldırıların sürebileceğini söylüyor. Küba, BM Güvenlik Konseyi'ni acil toplantıya çağırdı.",
-   "ilk": "2026-12-28"
+   "u": "https://www.bbc.com/turkce/articles/c64gg01pv700o",
+   "dev": "S-400",
+   "foto": {
+    "src": "foto/s400.jpg",
+    "alt": "Kamyon üzerindeki S-400 fırlatıcısı",
+    "yazi": "Arşiv: Moskova'daki bir S-400 fırlatıcısı, 2015.",
+    "kredi": "Соколрус, CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%D0%A1-400_%C2%AB%D0%A2%D1%80%D0%B8%D1%83%D0%BC%D1%84%C2%BB.JPG",
+    "yer": "50% 60%"
+   },
+   "sira": "Bakanlık ayrıntıları 31 Aralık'taki haftalık basın toplantısında paylaşacağını bildirdi.",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "metro",
+   "kat": "Türkiye",
+   "onem": 2,
+   "b": "İstanbul'da dokuz metro hattı yılbaşında sabaha kadar",
+   "o": "Taksim'e ve Eminönü'ne giden tramvaylarda ise 23.59'dan sonra bazı duraklar kapalı.",
+   "ne": "M1A, M1B, M2, M3, M4, M5, M6, M8 ve M9 hatları 31 Aralık'ı 1 Ocak'a bağlayan gece kesintisiz çalışacak. T1 tramvayı 23.59'dan sonra Kabataş-Beyazıt, T5 ise Eminönü-Küçükpazar arasında sefer yapmayacak. F4 füniküleri 02.00'ye kadar açık.",
+   "neden": "1 Ocak'ta kişiselleştirilmiş İstanbulkart sahipleri toplu taşımayı ücretsiz kullanabilecek.",
+   "k": "TRT Haber",
+   "u": "https://www.trthaber.com/haber/turkiye/istanbulda-metro-seferlerine-yilbasi-duzenlemesi-968506.html",
+   "dev": "9 hat",
+   "il": "İstanbul",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "karokul",
+   "kat": "Türkiye",
+   "onem": 2,
+   "b": "Altı ilde okullara kar tatili",
+   "o": "Kars, Ağrı, Van, Muş, Şırnak ve Hakkâri'de 31 Aralık'ta derslere ara verildi.",
+   "ne": "Kars'ta karar il genelindeki bütün okulları kapsıyor. Hakkâri'de merkez ile Yüksekova'daki okullar kapalı, Çukurca'da ise yalnız taşımalı eğitim durdu. Kararın kapsamı ilden ile değişiyor.",
+   "neden": "Valilikler buzlanma, tipi ve ulaşımda aksama uyarısı yapıyor.",
+   "k": "TRT Haber",
+   "u": "https://www.trthaber.com/haber/turkiye/6-ilde-egitime-kar-engeli-968507.html",
+   "dev": "6 il",
+   "sira": "Kararlar bir günlük. 1 Ocak zaten resmî tatil.",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "hava",
+   "kat": "Türkiye",
+   "onem": 2,
+   "b": "Yılbaşı gecesi batı kuru, doğu karlı",
+   "o": "İstanbul ve Ankara'da yağış beklenmiyor. Doğu Anadolu'da kar sürüyor.",
+   "ne": "Meteoroloji'ye göre 31 Aralık gecesi Doğu Karadeniz kıyısında yağmur, iç kesimlerinde kar var. Mardin, Batman ve Siirt çevresinde de yağmur bekleniyor. Yurdun kalanında hava parçalı bulutlu.",
+   "neden": "Gece ve sabah saatlerinde sis olabilir. Yola çıkacakların görüş mesafesine dikkat etmesi gerekiyor.",
+   "k": "TRT Haber",
+   "u": "https://www.trthaber.com/haber/turkiye/yilbasi-gecesi-hava-nasil-olacak-968465.html",
+   "dev": "Kar",
+   "sira": "Sıcaklıklar batıdan başlayarak mevsim normallerinin üstüne çıkacak.",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "van",
+   "kat": "Türkiye",
+   "onem": 2,
+   "b": "Muradiye için 190 milyon lira gönderildi",
+   "o": "İçişleri Bakanı Çiftçi, depremlerin ardından bölgeye on günde aktarılan kaynağı açıkladı.",
+   "ne": "Mustafa Çiftçi, Edremit'teki bir otelde kalan depremzedelerle görüştü. Bakan, 2 binden fazla görevlinin sahada olduğunu söyledi. Muradiye 20 ve 21 Aralık'ta 5,7 ve 5,4 büyüklüğünde iki depremle sarsılmıştı.",
+   "neden": "Kış koşullarında evine dönemeyen aileler hâlâ otellerde ağırlanıyor.",
+   "k": "TRT Haber",
+   "u": "https://www.trthaber.com/haber/gundem/bakan-ciftci-deprem-bolgesine-190-milyon-lira-kaynak-aktarildi-968503.html",
+   "dev": "190 milyon",
+   "il": "Van",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "saglikalim",
+   "kat": "Türkiye",
+   "onem": 2,
+   "b": "Sağlık Bakanlığı 29 binden fazla personel alacak",
+   "o": "Sözleşmeli kadrolar için tercihler ÖSYM'nin sitesinden 7 Ocak'a kadar yapılacak.",
+   "ne": "İlan Resmî Gazete'de yayımlandı. Yerleştirme KPSS puanına göre merkezî olarak yapılacak. Posta yoluyla ya da elden verilen tercih listeleri kabul edilmeyecek.",
+   "neden": "Unvanlara ve öğrenim düzeyine göre dağılım ilanda yer alıyor.",
+   "k": "TRT Haber",
+   "u": "https://www.trthaber.com/haber/ekonomi/saglik-bakanligina-29-bin-51-personel-alinacak-968347.html",
+   "dev": "29 bin kişi",
+   "sira": "Tercihler 7 Ocak'ta bitiyor.",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "koordinasyon",
+   "kat": "Siyaset",
+   "onem": 2,
+   "b": "Öcalan'ın koordinatörlüğünde yeni kurul kuruldu",
+   "o": "Barış ve Demokratik Toplum Koordinasyonu ilk toplantısını 29 Aralık'ta İmralı'da yaptı.",
+   "ne": "Kurulun sözcüleri DEM Partili Ebru Günay ile Saruhan Oluç. DEM Partili Pervin Buldan, kurulun silah bırakanların dönüşünü izleyeceğini ve sorunların çözümünde rol alacağını söyledi. İktidar ya da devlet kanadı, BBC Türkçe'nin haberi yayımlandığında henüz açıklama yapmamıştı.",
+   "neden": "Kurul, silah bırakma sonrası için yasal öneriler de hazırlayacak. İmralı heyeti ayrı bir yapı olarak çalışmayı sürdürecek.",
+   "k": "BBC News Türkçe",
+   "u": "https://www.bbc.com/turkce/articles/c3qjj4l2lp7zo",
+   "dev": "İmralı",
+   "sira": "Buldan, İmralı heyetinin yılbaşından sonra yeni bir görüşme yapmasını bekliyor.",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "ozer",
+   "kat": "Siyaset",
+   "onem": 2,
+   "b": "Ahmet Özer iki ay daha görevine dönemiyor",
+   "o": "İçişleri Bakanlığı, Esenyurt Belediye Başkanı için uzaklaştırma kararını uzattı.",
+   "ne": "28 Aralık'tan geçerli karar Özer'e 30 Aralık'ta bildirildi. Bakan Çiftçi, 18 Aralık'ta göreve iadenin önünde hukuki engel olmadığını söylemişti. MHP'li Feti Yıldız uzatmaya tepki gösterdi ve yargılamada kesin hüküm bulunmadığını hatırlattı.",
+   "neden": "Esenyurt'u kayyum yönetmeyi sürdürecek. Özer'in avukatı olan kızı, iadenin iki ay beklenmeden de mümkün olduğunu belirtiyor.",
+   "k": "DW Türkçe",
+   "u": "https://www.dw.com/tr/ahmet-özer-in-görevden-uzaklaştırılma-süresi-iki-ay-daha-uzatıldı/a-80319717",
+   "dev": "2 ay",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "s400tepki",
+   "kat": "Siyaset",
+   "onem": 2,
+   "b": "S-400 adımına Washington memnun, Moskova mesafeli",
+   "o": "ABD, kararın F-35'te iş birliğinin önünü açabileceğini söyledi. Kremlin sistemlerin Türkiye'ye ait olduğunu belirtti.",
+   "ne": "ABD Dışişleri sözcüsü, olası F-35 satışı için Kongre'yi bilgilendirmeyi sürdüreceklerini açıkladı. Kremlin Sözcüsü Peskov ise konunun Ankara ile görüşüldüğünü doğruladı ama füzelerin nereye gittiğine dair konuşmayacağını söyledi.",
+   "neden": "F-35 satışı için Ankara'nın adımı tek başına yetmiyor, ABD'de Kongre süreci de var.",
+   "k": "Euronews Türkçe",
+   "u": "https://tr.euronews.com/2026/12/30/abd-turkiyenin-s-400-kararini-memnuniyetle-karsiliyoruz",
+   "dev": "F-35",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "secim",
+   "kat": "Siyaset",
+   "onem": 1,
+   "b": "Partiler 2027'yi seçim hazırlığıyla geçirecek",
+   "o": "Normal seçim tarihi 7 Mayıs 2028. Son açıklamalar erken seçimde de 2028'i öne çıkarıyor.",
+   "ne": "Anayasa'ya göre Erdoğan'ın yeniden aday olabilmesi için Meclis'in seçimi yenileme kararı alması gerekiyor. AK Parti yöneticileri teşkilata hazırlık talimatı verdi. Partide daha önce Kasım 2027 de konuşulmuştu.",
+   "neden": "Seçimin ne kadar öne alınacağı yeni yılda iç siyasetin ana başlığı olacak.",
+   "k": "DW Türkçe",
+   "u": "https://www.dw.com/tr/2027-de-sandık-kurulmasa-da-seçim-yılı-mı-olacak/a-80312841",
+   "dev": "2028",
+   "ilk": "2026-12-31"
   },
   {
    "id": "ateskes",
    "kat": "Dünya",
    "onem": 3,
-   "b": "Ukrayna ilk kez yalnız kendi füzeleriyle vurdu",
-   "o": "Hedef, Rusya'nın Bryansk bölgesindeki bir elektronik fabrikasıydı. Bölge valisi üç yaralı bildirdi.",
-   "ne": "Zelenskiy, 27 Aralık'taki saldırıda yalnızca Ukrayna yapımı seyir füzeleri ve balistik füzeler kullanıldığını açıkladı. Ukrayna ordusu 28 Aralık'ta Smolensk'teki bir havacılık fabrikasını da vurduğunu duyurdu. Aynı günlerde Rus saldırıları sürdü, Kiev ve Kremençuk'ta birer kişi öldü.",
-   "neden": "Ukrayna bugüne kadar çoğunlukla müttefiklerinin sınırlı sayıdaki uzun menzilli silahlarına bağlıydı.",
+   "b": "Yılbaşı ateşkesi başladı, öncesi kanlı geçti",
+   "o": "Rusya ile Ukrayna 48 saat susacak. Son saatlerde iki taraf da birbirini vurdu.",
+   "ne": "Ateşkes 31 Aralık'ta Türkiye saatiyle 00.00'da başladı. Rus yetkililer, Ukrayna'nın Kursk bölgesindeki Lgov'a düzenlediği saldırıda 18 kişinin öldüğünü bildirdi. Rusya'nın saldırısında Kiev'de bir kişi öldü, binlerce ev elektriksiz ve susuz kaldı. İki ülke aynı gün 700 esiri takas etti.",
+   "neden": "Bu, planlanan üç kısa ateşkesin ikincisi. Bazı Ukraynalılar, aralarda yoğunlaşan saldırılar yüzünden bu molaların işe yaradığından kuşkulu.",
    "k": "BBC News",
-   "u": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
-   "dev": "120 km",
-   "sira": "İkinci 48 saatlik ateşkes yılbaşında başlayacak. Zelenskiy öncesinde büyük bir saldırı olabileceği uyarısını yaptı.",
-   "ilk": "2026-12-28"
+   "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+   "dev": "48 saat",
+   "saat": "00.00",
+   "foto": {
+    "src": "foto/ateskes.jpg",
+    "alt": "Akşam ışıklarında Kremlin ve Moskova Nehri",
+    "yazi": "Arşiv: Moskova'da Kremlin, 2012.",
+    "kredi": "Pavel Kazachkov, CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Moscow_Kremlin_(8281675670).jpg",
+    "yer": "50% 55%"
+   },
+   "sira": "Üçüncü ateşkes 6-7 Ocak'ta. Putin ve Trump, ocakta Abu Dabi'de yeni bir görüşme turunu konuştu.",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "kuba",
+   "kat": "Dünya",
+   "onem": 3,
+   "b": "Küba lideri: İmparatorluğun önünde diz çökmeyeceğiz",
+   "o": "Diaz-Canel, ABD saldırısının halkı birleştirdiğini savundu. Trump ise görüşmelerin iyi gittiğini söylüyor.",
+   "ne": "Diaz-Canel, vurulan yerin bir bölümünde mutfak eşyası üretildiğini öne sürdü. ABD, hedefte gizlice silah geliştirildiği görüşünde. BM Genel Sekreteri Guterres ve Almanya saldırının uluslararası hukuka uymadığını belirtti, Kolombiya ve Arjantin ise ABD'yi destekledi.",
+   "neden": "Saldırı, Washington'ın müttefikleri arasında da tartışma yarattı. Papa Leo iki tarafı diyaloğa çağırdı.",
+   "k": "BBC News",
+   "u": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko",
+   "dev": "Havana",
+   "ilk": "2026-12-31"
   },
   {
    "id": "leverkusen",
    "kat": "Dünya",
    "onem": 2,
-   "b": "Leverkusen'de bina çöktü: 2 ölü, 10 kişi aranıyor",
-   "o": "Almanya'daki dört katlı apartman 28 Aralık'ta sabaha karşı yıkıldı. Dört kişi sağ kurtuldu.",
-   "ne": "Belediyenin öğleden sonraki açıklamasına göre yaklaşık 300 görevli enkazda çalışıyor. Molozun bir bölümü elle kaldırılıyor. Köpekler ve cep telefonu bulan bir sistem de aramaya katıldı. Bitişikteki iki bina boşaltıldı.",
-   "neden": "Çökmenin nedeni bilinmiyor. Polis çevrede oturanların ifadesini alıyor.",
-   "k": "DW Türkçe",
-   "u": "https://www.dw.com/tr/almanya-nın-leverkusen-kentinde-bina-çöktü-en-az-iki-ölü/a-80303735",
+   "b": "Leverkusen'de ölü sayısı 8, bir sakin soruşturuluyor",
+   "o": "Polis, çöken binada patlamaya enkazdan sağ çıkan bir kişinin yol açıp açmadığını araştırıyor.",
+   "ne": "Kayıp olarak aranan son kişinin cansız bedenine 30 Aralık sabahı ulaşıldı. Ölenlerden biri yedi yaşında bir çocuk. 56 yaşındaki şüpheli hastanede. Patlamanın kesin nedeni ve olası bir amaç henüz bilinmiyor.",
+   "neden": "Olay önce bina çökmesi olarak duyurulmuştu, soruşturma artık patlama ihtimaline odaklanıyor.",
+   "k": "BBC News",
+   "u": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
    "dev": "Leverkusen",
-   "sira": "Arama çalışmaları sürüyor, sayılar değişebilir.",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "kktc",
+   "kat": "Dünya",
+   "onem": 2,
+   "b": "Kuzey Kıbrıs'ta yeni hükümet göreve başladı",
+   "o": "Başbakan Sıla Usar İncirli, iki kesim arasında yeni geçiş noktaları için söz verdi.",
+   "ne": "CTP ile TDP'nin kurduğu kabine 29 Aralık'ta Cumhurbaşkanı Erhürman'a sunuldu. İncirli, yolsuzlukla mücadele ve nüfus sayımı çalışmalarına hemen başlayacaklarını söyledi. Dışişleri Bakanı Erkut Şahali oldu.",
+   "neden": "Yedi yılı aşkın aradan sonra ilk kez adanın birleşmesini destekleyen bir hükümet iş başında.",
+   "k": "Euronews Türkçe",
+   "u": "https://tr.euronews.com/2026/12/29/kuzey-kibrista-yeniden-birlesme-yanlisi-yeni-hukumet-goreve-basladi",
+   "dev": "KKTC",
+   "sira": "Güven oylaması 9 Ocak'ta.",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "koreevlat",
+   "kat": "Dünya",
+   "onem": 2,
+   "b": "Güney Kore'den 70 yıl sonra ilk kez evlatlık gitmedi",
+   "o": "Ülke, yılı yurt dışına tek çocuk göndermeden kapatmaya hazırlanıyor.",
+   "ne": "1950'lerden bu yana yaklaşık 170 bin çocuk başka ülkelere evlatlık verildi. Bağımsız bir komisyon, bazı çocukların kaçırıldığını ve belgelerin uydurulduğunu ortaya çıkarmıştı. Devlet, evlat edinme işlerini Temmuz 2025'te özel kurumlardan devraldı.",
+   "neden": "Hükümet yurt dışına evlatlık vermeyi 2029'a kadar tümüyle bitirmek istiyor.",
+   "k": "BBC News",
+   "u": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro",
+   "dev": "70 yıl",
+   "sira": "Resmî sayılar 2027'de açıklanacak.",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "nufus",
+   "kat": "Dünya",
+   "onem": 1,
+   "b": "Dünya 2027'ye 8,34 milyar kişiyle giriyor",
+   "o": "Nüfus artmayı sürdürüyor ama artış yavaşlıyor.",
+   "ne": "Alman Dünya Nüfusu Vakfı'nın raporuna göre Avrupa Birliği'nde ölümler doğumları geçti. En hızlı artış yılda yüzde 2,5 ile Sahra Altı Afrika'da.",
+   "neden": "Bazı bölgeler yaşlanırken bazıları hızla gençleşiyor. Bu fark iş gücünü, göçü ve emekliliği etkiliyor.",
+   "k": "DW Türkçe",
+   "u": "https://www.dw.com/tr/dünya-2027-ye-8-34-milyar-kişiyle-giriyor/a-80321762",
+   "dev": "8,34 milyar",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "mtv",
+   "kat": "Ekonomi",
+   "onem": 2,
+   "b": "Motorlu Taşıtlar Vergisi'nde indirim beklenmiyor",
+   "o": "Vergi yeni yılda yüzde 27,83 artacak. Cumhurbaşkanı bu oranı değiştirebiliyor.",
+   "ne": "NTV'nin haberine göre bakanlık, zammı yeniden değerleme oranında uygulayacak ve geliri emekli maaşlarındaki iyileştirme için kullanacak. Geçen yıl aynı oran bir kararla yüzde 25,49'dan yüzde 18,95'e indirilmişti.",
+   "neden": "Oran değişmezse yurt dışı çıkış harcı 1.250 liradan 1.598 liraya, B sınıfı ehliyet bedeli 8.634 liraya çıkacak.",
+   "k": "NTV",
+   "u": "https://www.ntv.com.tr/ntvpara/emekli-maasina-kaynak-olacak-mtvde-indirim-beklenmiyor-1757901",
+   "dev": "%27,83",
+   "sira": "Emekli zammını belirleyecek aralık enflasyonu 4 Ocak'ta açıklanacak.",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "motorin",
+   "kat": "Ekonomi",
+   "onem": 2,
+   "b": "Motorinde litre başına 3,26 lira indirim",
+   "o": "Fiyat ülke genelinde 90 liranın altına iniyor. Benzinde değişiklik beklenmiyor.",
+   "ne": "İndirimin 31 Aralık'ta pompaya yansıması bekleniyor. Litre fiyatı İstanbul'da 85,94, Ankara'da 87,04, İzmir'de 87,34 lira olacak. Doğu illerinde 88,74 lira öngörülüyor.",
+   "neden": "Motorin, nakliye ve tarım maliyetlerini doğrudan etkiliyor.",
+   "k": "NTV",
+   "u": "https://www.ntv.com.tr/ntvpara/motorine-indirim-yapilacak-1757944",
+   "dev": "-3,26 TL",
+   "tablo": {
+    "baslik": "Beklenen litre fiyatı",
+    "mac": [
+     [
+      "İstanbul",
+      "85,94 TL"
+     ],
+     [
+      "Ankara",
+      "87,04 TL"
+     ],
+     [
+      "İzmir",
+      "87,34 TL"
+     ],
+     [
+      "Doğu illeri",
+      "88,74 TL"
+     ]
+    ]
+   },
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "fonlar",
+   "kat": "Ekonomi",
+   "onem": 2,
+   "b": "Kapatılan 131 fonun 97'sinde tasfiye bitti",
+   "o": "SPK, kalan 34 fonun 12'sinde de son aşamaya geçildiğini açıkladı.",
+   "ne": "Kurul, para piyasası fonları ile hisse yoğun serbest fonlar için ağustosta yeni sınırlar getirmişti. Amaç, ilişkili şirketler arasındaki teminatsız borçlanmayı ve olağan dışı fiyat hareketlerini önlemek.",
+   "neden": "Fon krizi eylülde borsada sert düşüşe yol açmıştı. Yatırımcılar paralarının ne zaman döneceğini bekliyor.",
+   "k": "TRT Haber",
+   "u": "https://www.trthaber.com/haber/ekonomi/spk-tasfiye-surecindeki-131-fondan-97sinin-tasfiyesi-tamamlandi-968346.html",
+   "dev": "97 / 131",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "dogalgaz",
+   "kat": "Ekonomi",
+   "onem": 2,
+   "b": "Doğal gaz faturası neden kabardı?",
+   "o": "Limiti aşan evlerde o dönemin bütün tüketimi yüksek tarifeden hesaplanıyor.",
+   "ne": "Nisanda gelen yüzde 25 zamla birlikte kademeli tarife de başladı. İstanbul'da aralık sınırı 259,35 metreküp. KDV hariç metreküp fiyatı sınırın altında yaklaşık 14, üstünde 21 lira.",
+   "neden": "Sınırı biraz aşmak bile faturayı belirgin biçimde büyütüyor. Limit, ilin ortalama tüketiminin yüzde 75 fazlası olarak belirleniyor.",
+   "k": "BBC News Türkçe",
+   "u": "https://www.bbc.com/turkce/articles/c3wyydek0kwqo",
+   "dev": "259 m³",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "borsa",
+   "kat": "Ekonomi",
+   "onem": 1,
+   "b": "Borsa yükseldi, altın geriledi",
+   "o": "BIST 100 endeksi 30 Aralık'ı yüzde 0,36 artışla 11.516,85 puanda kapattı.",
+   "ne": "İşlem hacmi 109,9 milyar lira oldu. En çok finansal kiralama ve faktoring hisseleri kazandı, turizm hisseleri geriledi. Borsa İstanbul'da standart altının kilosu yüzde 1,36 düşüşle 5 milyon 930 bin liraya indi.",
+   "neden": "",
+   "k": "TRT Haber",
+   "u": "https://www.trthaber.com/haber/ekonomi/borsa-gunu-yukselisle-tamamladi-968493.html",
+   "dev": "11.516",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "fed",
+   "kat": "Ekonomi",
+   "onem": 1,
+   "b": "ABD Merkez Bankası yeni faiz artışlarına hazırlanıyor",
+   "o": "Aralık tutanaklarına göre yetkililerin neredeyse tamamı ek artışı uygun görüyor.",
+   "ne": "Banka, 8-9 Aralık toplantısında faizi çeyrek puan artırıp yüzde 4-4,25 aralığına çıkarmıştı. Yetkililerin çoğu, enflasyonu yüzde 2'ye indirme çabasının durduğunu düşünüyor.",
+   "neden": "ABD'de yüksek faiz, gelişen ülkelere para girişini zorlaştırabilir ve doları güçlendirebilir.",
+   "k": "NTV",
+   "u": "https://www.ntv.com.tr/ntvpara/fedden-enflasyon-uyarisi-faiz-artislari-devam-edebilir-1758045",
+   "dev": "%4-4,25",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "satranc",
+   "kat": "Spor",
+   "onem": 3,
+   "b": "Ediz Gürel dünya ikincisi, finalde Carlsen'e yenildi",
+   "o": "18 yaşındaki millî satranççı, İstanbul'daki yıldırım şampiyonasında gümüş madalya aldı.",
+   "ne": "Norveçli Magnus Carlsen finali kazanıp şampiyon oldu. ABD'li Hans Niemann ile Çinli Yu Yangyi üçüncülüğü paylaştı. Kadınlarda şampiyon Çinli Zhu Jiner, ikinci ise İngiliz Bodhana Sivanandan. Gürel, iyi konumlar bulduğunu ama basit hatalar yaptığını söyledi.",
+   "neden": "Gürel, Türk satrancında daha önce ulaşılmamış bir dereceye imza attığını belirtti.",
+   "k": "TRT Haber",
+   "u": "https://www.trthaber.com/haber/gundem/ediz-gurel-dunya-satranc-sampiyonasinda-ikinci-oldu-968499.html",
+   "dev": "Gümüş",
+   "tablo": {
+    "baslik": "Yıldırım satranç, açık kategori",
+    "mac": [
+     [
+      "Şampiyon",
+      "Magnus Carlsen"
+     ],
+     [
+      "İkinci",
+      "Ediz Gürel"
+     ],
+     [
+      "Üçüncü",
+      "Hans Niemann"
+     ],
+     [
+      "Üçüncü",
+      "Yu Yangyi"
+     ]
+    ]
+   },
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "efes",
+   "kat": "Spor",
+   "onem": 2,
+   "b": "Efes Barcelona'yı dağıttı, Beşiktaş son saniyede güldü",
+   "o": "Efes 101-75, Beşiktaş 74-72 kazandı. Siyah-beyazlılar yedi maçlık yenilgi serisini bitirdi.",
+   "ne": "Efes, Barcelona karşısında farkı 33 sayıya kadar çıkardı. Strazel 19, Dozier 17 sayı attı. Beşiktaş'a Münih'te galibiyeti Anthony Brown'ın son saniye basketi getirdi.",
+   "neden": "Efes 20 maçta sekizinci, Beşiktaş yedinci galibiyetini aldı.",
+   "k": "NTV Spor",
+   "u": "https://www.ntv.com.tr/sporskor/anadolu-efes-barcelonaya-fark-atti-2026yi-galibiyetle-kapatti-1758041",
+   "dev": "101-75",
+   "sira": "Efes 7 Ocak'ta Fenerbahçe ile karşılaşacak.",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "euroleague",
+   "kat": "Spor",
+   "onem": 2,
+   "b": "Fenerbahçe, Panathinaikos'u İstanbul'da devirdi",
+   "o": "EuroLeague'deki maçı 76-72 kazandı ve 15. galibiyetini aldı.",
+   "ne": "Fenerbahçe üçüncü çeyrekte farkı 14 sayıya çıkardı, son dakikalarda gelen baskıya dayandı. Will Clyburn 15 sayı ve 6 ribauntla oynadı, Wade Baldwin 13 sayı ekledi.",
+   "neden": "Sarı-lacivertliler 20 maçta 15 galibiyet, 5 yenilgiye ulaştı.",
+   "k": "Eurohoops",
+   "u": "https://www.eurohoops.net/en/euroleague/2057105/euroleague-roundup-fenerbahce-holds-off-panathinaikos-in-istanbul/",
+   "dev": "76-72",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "trabzon",
+   "kat": "Spor",
+   "onem": 2,
+   "b": "Trabzonspor'un stadı ve forması Turkcell'e emanet",
+   "o": "9,5 yıllık anlaşma kulübe yılda 275,4 milyon lira artı KDV getirecek.",
+   "ne": "Anlaşma stadın isim hakkını ve formanın göğüs reklamını kapsıyor. 1 Ocak 2027'de başlayıp 30 Haziran 2036'da bitecek. Kulüp anlaşmayı Kamuyu Aydınlatma Platformu'nda duyurdu.",
+   "neden": "",
+   "k": "NTV Spor",
+   "u": "https://www.ntv.com.tr/sporskor/trabzonsporun-yeni-stadyum-ve-forma-sponsoru-belli-oldu-1758009",
+   "dev": "9,5 yıl",
+   "il": "Trabzon",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "superkupa",
+   "kat": "Spor",
+   "onem": 2,
+   "b": "Süper Kupa'da yarı finaller 4 ve 5 Ocak'ta",
+   "o": "Galatasaray Konyaspor'la Adana'da, Fenerbahçe Trabzonspor'la İzmir'de oynayacak.",
+   "ne": "İki yarı final de tek maç. Fenerbahçe ile Trabzonspor'un ligdeki son karşılaşmasını Fenerbahçe 3-1 kazanmıştı. Final 9 Ocak'ta Antalya'da.",
+   "neden": "Sezonun ilk kupası sahibini bulacak.",
+   "k": "NTV Spor",
+   "u": "https://www.ntv.com.tr/sporskor/trabzonspor-fenerbahce-super-kupa-maci-ne-zaman-iki-takimda-hedef-final-1757507",
+   "dev": "Süper Kupa",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "kasimpasa",
+   "kat": "Spor",
+   "onem": 1,
+   "b": "Kasımpaşa 56 gün sonra yine hocasız kaldı",
+   "o": "Alfred Schreuder, eski takımı Club Brugge'e döndü. Kulüp 350 bin avro tazminat aldı.",
+   "ne": "Kasımpaşa daha önce Emre Belözoğlu'nu Fenerbahçe'ye kaptırmıştı. Hollandalı Schreuder altı lig maçında üç galibiyet, iki beraberlik ve bir yenilgi aldı.",
+   "neden": "Takım ilk yarıyı 28 puanla kapattı. Yeni teknik direktör henüz belli değil.",
+   "k": "NTV Spor",
+   "u": "https://www.ntv.com.tr/sporskor/galeri-kasimpasa-ikinci-kez-teknik-direktorsuz-kaldi-schreuder-de-gitti-1758025",
+   "dev": "56 gün",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "premierlig",
+   "kat": "Spor",
+   "onem": 1,
+   "b": "Arsenal kazandı, Leeds ilk dörde girdi",
+   "o": "Lider, Fulham'ı deplasmanda 2-1 yendi. Leeds, Hull City'yi 5-0 geçti.",
+   "ne": "Arsenal, Fulham karşısında geriye düştü ama Hincapie ve Tzolis'in golleriyle kazandı. Manchester United, Sunderland'i 2-0 yendi. Manchester City ise Everton'la golsüz berabere kaldı.",
+   "neden": "Leeds, sezonun bu aşamasında 2002'den beri ilk kez ilk dörtte.",
+   "k": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/football/live/c34gn2wljzwdt",
+   "dev": "5-0",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "yengec",
+   "kat": "Espor ve oyun",
+   "onem": 2,
+   "b": "Another Crab's Treasure 24 saatliğine ücretsiz",
+   "o": "Keşiş yengeciyle oynanan aksiyon oyunu 31 Aralık 19.00'a kadar Epic Games Store'da bedava.",
+   "ne": "Oyunda Kril adlı yengeç, deniz dibindeki çöpleri kabuk olarak kullanıyor. 50'den fazla kabuk var. Oyunun normal fiyatı 419 lira. Süre içinde alınırsa kütüphanede kalıcı oluyor.",
+   "neden": "Mağaza yıl sonu kampanyasında her gün yeni bir oyun açıyor. Oyunda Türkçe dil desteği yok.",
+   "k": "ShiftDelete",
+   "u": "https://shiftdelete.net/another-crabs-treasure-epic-games-ucretsiz",
+   "dev": "Bedava",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "esporizle",
+   "kat": "Espor ve oyun",
+   "onem": 2,
+   "b": "Yılın en çok izlenen esporu Mobile Legends oldu",
+   "o": "M7 Dünya Şampiyonası'nı aynı anda 5,68 milyon kişi izledi. League of Legends zirveyi bıraktı.",
+   "ne": "League of Legends'ın en yüksek değeri 4,02 milyonla Dünya Şampiyonası'ndan geldi. Counter-Strike 2,75 milyonla üçüncü. Toplam izlenme saatinde ise Güney Kore ligi LCK önde.",
+   "neden": "League of Legends'ın dört yıllık birinciliği sona erdi. Tüm zamanların rekoru hâlâ 6,94 milyonla onda.",
+   "k": "The Loadout",
+   "u": "https://theloadout.com/mobile-legends-tops-lol-most-watched-esport-2026",
+   "dev": "5,68 milyon",
+   "tablo": {
+    "baslik": "Aynı anda en çok izleyici",
+    "mac": [
+     [
+      "Mobile Legends",
+      "5,68 milyon"
+     ],
+     [
+      "League of Legends",
+      "4,02 milyon"
+     ],
+     [
+      "Counter-Strike 2",
+      "2,75 milyon"
+     ]
+    ]
+   },
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "otobus",
+   "kat": "Espor ve oyun",
+   "onem": 1,
+   "b": "Otobüs Simulator Türkiye'ye semt pazarı geldi",
+   "o": "Yeni sürümde yol çalışmaları ve rakip minibüsler de var.",
+   "ne": "1.4.4 güncellemesi iPhone ve iPad için yayımlandı. Araçlar artık kirleniyor ve arızalanıyor, sanayide onarılabiliyor. Haftalık sıralama her pazartesi sıfırlanıyor.",
+   "neden": "",
+   "k": "ShiftDelete",
+   "u": "https://shiftdelete.net/otobus-simulator-turkiye-guncellemesi-yol-calismalari-semt-pazari",
+   "dev": "1.4.4",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "google",
+   "kat": "Teknoloji",
+   "onem": 2,
+   "b": "Google'dan iki yapay zekâ modelinin kodu çalındı",
+   "o": "Saldırganlar Noel günlerinde bir test ortamına girip Gemini 4 Hydrogen ve Carbon'un kodlarını kopyaladı.",
+   "ne": "Google, saldırganların bir çalışanın giriş bilgilerini kullandığını açıkladı. Şirkete göre modellerde değişiklik yapılmadı ve müşteri verilerine erişildiğine dair iz yok. Saldırganın kim olduğu bilinmiyor.",
+   "neden": "BBC'ye konuşan bir uzmana göre bu, büyük bir yapay zekâ şirketinden kod çalındığı açıklanan ilk olay.",
+   "k": "BBC News Türkçe",
+   "u": "https://www.bbc.com/turkce/articles/cqj992krpry4o",
+   "dev": "Gemini 4",
+   "sira": "Google soruşturmayı ABD'deki yetkililerle birlikte yürütüyor.",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "snapchat",
+   "kat": "Teknoloji",
+   "onem": 2,
+   "b": "Snapchat gençler için 500 milyon dolara kadar ödeyecek",
+   "o": "Şirket, uygulamanın gençleri bağımlı yapacak biçimde tasarlandığı iddialarını uzlaşmayla kapatıyor.",
+   "ne": "Ödeme 350 milyon dolarla başlayacak, yeni eyaletler katılırsa artacak ve sekiz yıla yayılacak. Anlaşmaya katılan eyaletlerde 13-17 yaş için günlük 90 dakika sınırı gelecek. 18 yaş altına estetik ameliyat filtreleri kapanacak.",
+   "neden": "Meta, TikTok ve Google da benzer iddialarla karşı karşıya. Kurallar şimdilik yalnız ABD'de geçerli.",
+   "k": "BBC News",
+   "u": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
+   "dev": "90 dakika",
+   "sira": "Anlaşma 1 Şubat'ta başlıyor, mahkeme onayı gerekiyor.",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "tesla",
+   "kat": "Teknoloji",
+   "onem": 2,
+   "b": "Tesla'nın kapı kolları için 3,7 milyon araca inceleme",
+   "o": "ABD'de akü boşalınca kapıların dışarıdan açılmadığına dair şikâyetler araştırılıyor.",
+   "ne": "Güvenlik kurumu NHTSA 34 şikâyet aldı, 29'unda birilerinin araçta kaldığı öne sürülüyor. Dört ebeveyn çocuğuna ulaşmak için cam kırdığını bildirdi. Kayıtlarda bir yaralanma var, ölüm yok.",
+   "neden": "İnceleme yeni aşamasında geri çağırmaya varabilir. Çin gömme kapı kollarını 2027'den itibaren yasaklamayı planlıyor.",
+   "k": "Webtekno",
+   "u": "https://www.webtekno.com/tesla-kapi-kolu-tasarimi-basina-dert-oldu-h231442.html",
+   "dev": "3,7 milyon",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "robotkimlik",
+   "kat": "Teknoloji",
+   "onem": 1,
+   "b": "Çin'de her robotun bir kimlik numarası olacak",
+   "o": "20 karakterlik kod robotun üreticisini, türünü ve seri numarasını gösterecek.",
+   "ne": "Ulusal standart 1 Şubat 2027'de yürürlüğe giriyor. Kod robotun içinde saklanacak, üstünde de QR gibi okunabilir biçimde yer alacak. Başlangıçta gönüllü olacak ama bakanlık zorunlu kayıt önerdi.",
+   "neden": "Amaç arızaların izini sürmek ve kaza hâlinde sorumluyu bulmak.",
+   "k": "Euronews Türkçe",
+   "u": "https://tr.euronews.com/2026/12/30/cinin-yeni-robot-standardi-her-makineye-benzersiz-dijital-kimlik-kodu",
+   "dev": "20 karakter",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "sarj",
+   "kat": "Teknoloji",
+   "onem": 1,
+   "b": "Avrupa'da hızlı şarjda kartla ödeme şart oluyor",
+   "o": "1 Ocak'tan itibaren ana yollardaki istasyonlarda uygulama indirmek gerekmeyecek.",
+   "ne": "Kural, 50 kilovat ve üzerindeki ücretli şarj noktalarını kapsıyor. Eski cihazlar da kart okuyabilmek zorunda. Yalnızca QR kodla ödeme sunmak yetmeyecek.",
+   "neden": "Elektrikli arabayla Avrupa'ya gidenlerin işi kolaylaşacak. Türkiye'de benzer şart yalnız otoyollara yeni kurulan istasyonlarda var.",
+   "k": "ShiftDelete",
+   "u": "https://shiftdelete.net/avrupa-sarj-istasyonu-kartla-odeme-zorunlu-afir-2027",
+   "dev": "Kart",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "iss",
+   "kat": "Bilim ve sağlık",
+   "onem": 2,
+   "b": "Uzay istasyonunun soğutma sistemi onarıldı",
+   "o": "İki astronot altı günde üçüncü kez dışarı çıktı. Yeni pompa sorunsuz çalışıyor.",
+   "ne": "Anil Menon ile Joshua Kutryk 29 Aralık'ta 6 saat 27 dakika dışarıda kaldı. Dört sıvı hattını bağlayıp arızalı pompayı depo alanına taşıdılar. Sistem 21 Aralık'ta kapanmıştı.",
+   "neden": "İstasyonda iki dış soğutma hattı var. Biri durunca bazı deneyler ve cihazlar kapatılmıştı.",
+   "k": "NASA",
+   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+   "dev": "6 sa 27 dk",
+   "foto": {
+    "src": "foto/iss.jpg",
+    "alt": "Uzay yürüyüşündeki astronot",
+    "yazi": "Arşiv: NASA astronotu Chris Williams uzay yürüyüşünde, Mart 2026.",
+    "kredi": "NASA, kamu malı",
+    "url": "https://commons.wikimedia.org/wiki/File:NASA_astronaut_Chris_Williams_during_a_spacewalk_outside_the_International_Space_Station_(iss074e040292).jpg",
+    "yer": "50% 40%"
+   },
+   "sira": "Kapatılan cihazlar önümüzdeki günlerde yeniden açılacak.",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "kalpyz",
+   "kat": "Bilim ve sağlık",
+   "onem": 2,
+   "b": "Yapay zekâ kalp riskini yıllar önceden görebilir",
+   "o": "Oxford'un öncülük ettiği araç, sıradan tomografide gözle fark edilmeyen iltihap izini arıyor.",
+   "ne": "Araç, kalp damarlarının çevresindeki yağ dokusundaki küçük değişimleri inceliyor. Boya iğnesi ya da ek çekim gerekmiyor. Çalışma JAMA Cardiology dergisinde kasımda yayımlandı.",
+   "neden": "Taramasında damar kireci görülmeyen kişilerde de kalp krizi riski olabiliyor.",
+   "k": "Euronews Türkçe",
+   "u": "https://tr.euronews.com/2026/12/30/oxford-universitesinden-yapay-zeka-kalp-krizi-riskini-yillar-onceden-ongorebilir",
+   "dev": "Kalp",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "yilkelime",
+   "kat": "Kültür",
+   "onem": 2,
+   "b": "Yılın kelimesi: gerçeklik",
+   "o": "Türk Dil Kurumu'nun oylamasına 317 binden fazla kişi katıldı.",
+   "ne": "Finalde erdem, güven, merhamet ve umut da vardı. Kurum, teknolojinin insanın gerçekle ilişkisini değiştirdiğine dikkat çekti. 2025'te dijital vicdan, 2024'te kalabalık yalnızlık seçilmişti.",
+   "neden": "Dünyada da konu yapay zekâ: Oxford bu yıl slopaganda, Cambridge ise insan anlamına gelen human sözcüğünü seçti.",
+   "k": "BBC News Türkçe",
+   "u": "https://www.bbc.com/turkce/articles/cmwyyd553k3yo",
+   "dev": "gerçeklik",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "sinema",
+   "kat": "Kültür",
+   "onem": 2,
+   "b": "Sinemada yılın filmi: 2 Aile Arasında",
+   "o": "Filmi 3 milyon 62 bin kişi izledi. Örümcek-Adam ikinci sırada kaldı.",
+   "ne": "Sinemalara yıl boyunca 33,5 milyon kişi gitti. Seyircinin yüzde 38,8'i yerli film seçti. Birinci film 930 milyon lirayı aşan hasılat yaptı.",
+   "neden": "En çok izlenen on filmin dördü yerli yapım.",
+   "k": "TRT Haber",
+   "u": "https://www.trthaber.com/haber/kultur-sanat/sinemalarda-2026nin-en-cok-izlenen-filmi-belli-oldu-968450.html",
+   "dev": "3 milyon",
+   "tablo": {
+    "baslik": "İlk iki film",
+    "mac": [
+     [
+      "2 Aile Arasında",
+      "3.062.073 kişi"
+     ],
+     [
+      "Örümcek-Adam",
+      "2.863.268 kişi"
+     ]
+    ]
+   },
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "dune",
+   "kat": "Kültür",
+   "onem": 1,
+   "b": "Çin'de galası iptal edilen Dune yine de vizyonda",
+   "o": "Dune: Part Three, resmî takvime göre 31 Aralık'ta Çin sinemalarında.",
+   "ne": "Haberlere göre iptalin arkasında kostüm tasarımcısının sözleri var. Tasarımcı, Timothée Chalamet'nin bir giysisinde Dalay Lama'nın kıyafetinden esinlendiğini söylemişti. Çinli yetkililer iptal için gerekçe açıklamadı.",
+   "neden": "Çin, sürgündeki Tibet liderine yapılan her göndermeye çok duyarlı.",
+   "k": "BBC News",
+   "u": "https://www.bbc.co.uk/news/articles/cvzeede52dldo",
+   "dev": "Dune 3",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "piyango",
+   "kat": "Yaşam",
+   "onem": 2,
+   "b": "Milli Piyango'da büyük ikramiye 23.15'te",
+   "o": "Yılbaşı çekilişi 31 Aralık 18.30'da başlıyor. İnternetten bilet satışı 18.00'de kapanıyor.",
+   "ne": "Büyük ikramiye 1 milyar lira. Amorti dahil yaklaşık 5,8 milyar lira dağıtılacak. Tam bilet 1.000, yarım 500, çeyrek 250 lira.",
+   "neden": "Sonuçlar kurumun internet sitesinden ve uygulamasından bilet numarasıyla sorgulanabilecek.",
+   "k": "CNN Türk",
+   "u": "https://www.cnnturk.com/ekonomi/milli-piyango-yilbasi-cekilisine-kac-gun-kaldi-yilbasi-cekilisi-hangi-gun-saat-kacta-yapilacak-biletler-tukendi-mi-satislar-ne-3511881",
+   "dev": "1 milyar TL",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "sinoppasta",
+   "kat": "Yaşam",
+   "onem": 1,
+   "b": "Bu pastadan altın ya da pırlanta çıkabilir",
+   "o": "Sinop'taki bir pastane yılbaşı pastalarına 30 yıldır hediye saklıyor.",
+   "ne": "Pastaneye göre pastaların yaklaşık yüzde 20'sinde sürpriz var. Pırlantalar artık sertifikasıyla birlikte konuyor, böylece şehir dışındaki müşterinin belge için dönmesi gerekmiyor.",
+   "neden": "",
+   "k": "NTV",
+   "u": "https://www.ntv.com.tr/turkiye/30-yillik-gelenek-surecek-pastalardan-altin-ve-pirlanta-cikiyor-1758036",
+   "dev": "30 yıl",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "yalancilar",
+   "kat": "Yaşam",
+   "onem": 1,
+   "b": "İzmir'de yalan söylemeyenin giremediği kahve",
+   "o": "Konak'taki Yalancılar Kıraathanesi'nde esnaf pembe yalanlarla stres atıyor.",
+   "ne": "Müdavimlerin çoğu çevredeki deri ustaları. Kimi at yarışında kazandığını, kimi beş parasız olduğunu anlatıyor. Tuvaletin kapısındaki arızalı yazısı bile şaka.",
+   "neden": "",
+   "k": "NTV",
+   "u": "https://www.ntv.com.tr/yerel-haberler/galeri-kapidaki-arizali-yazisi-bile-yalan-izmirde-yalancilar-kiraathanesi-1757924",
+   "dev": "Yalan",
+   "il": "İzmir",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "rio",
+   "kat": "Yaşam",
+   "onem": 1,
+   "b": "Rio yılbaşına sıcak ve elektrik kesintisiyle giriyor",
+   "o": "Copacabana'nın bazı bölgelerinde elektrik 48 saatten uzun süre kesik kaldı.",
+   "ne": "Dağıtım şirketi, kesintileri aşırı yüklenen şebekeye bağlıyor. Birçok işletme jeneratöre geçti. Bir market yalnızca kasasını otomobilden aldığı elektrikle çalıştırabildi.",
+   "neden": "Kent, dünyanın en kalabalık yılbaşı kutlamalarından birine hazırlanıyor.",
+   "k": "Euronews Türkçe",
+   "u": "https://tr.euronews.com/2026/12/30/rio-de-janeiroda-yilbasi-oncesi-asiri-sicaklar-elektrik-kesintilerine-yol-acti",
+   "dev": "40 derece",
+   "ilk": "2026-12-31"
   },
   {
    "id": "sirbistan",
@@ -85,7 +755,8 @@
      ]
     ]
    },
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "kamerun",
@@ -99,7 +770,8 @@
    "u": "https://www.bbc.co.uk/news/articles/c3n0019vj08do",
    "dev": "Yaounde",
    "sira": "Soruşturma, sorumluları ve olayın nasıl yaşandığını ortaya çıkarmayı amaçlıyor.",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "hasina",
@@ -112,7 +784,8 @@
    "k": "BBC News",
    "u": "https://www.bbc.co.uk/news/articles/cm755z9y31plo",
    "dev": "Sınır kapısı",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "hurmuz",
@@ -125,7 +798,8 @@
    "k": "TRT Haber",
    "u": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-968134.html",
    "dev": "2 tanker",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "kubatepki",
@@ -139,7 +813,8 @@
    "u": "https://www.bbc.com/turkce/articles/ck300dg748qzo",
    "dev": "Ankara",
    "il": "Ankara",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "fonrapor",
@@ -152,7 +827,8 @@
    "k": "BBC News Türkçe",
    "u": "https://www.bbc.com/turkce/articles/cqvggej6vmlro",
    "dev": "270 milyar $",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "kavala",
@@ -165,7 +841,8 @@
    "k": "BBC News Türkçe",
    "u": "https://www.bbc.com/turkce/articles/c6rrr01jpwvqo",
    "dev": "Gezi davası",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "gokbey",
@@ -178,7 +855,8 @@
    "k": "TRT Haber",
    "u": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-milli-gururumuz-gokbey-2027de-milletimizin-hizmetinde-olacak-968132.html",
    "dev": "600 araç",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "kirsehir",
@@ -191,7 +869,8 @@
    "k": "TRT Haber",
    "u": "https://www.trthaber.com/haber/turkiye/kirsehirde-otomobil-ile-tirin-carpismasi-sonucu-4-kisi-oldu-968165.html",
    "dev": "Mucur",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "esenyurt",
@@ -204,23 +883,9 @@
    "k": "NTV",
    "u": "https://www.ntv.com.tr/turkiye/esenyurtta-11-katli-bina-yikim-sirasinda-yola-coktu-1757648",
    "dev": "Esenyurt",
-   "saat": "14.00",
    "il": "İstanbul",
-   "ilk": "2026-12-28"
-  },
-  {
-   "id": "hava",
-   "kat": "Türkiye",
-   "onem": 2,
-   "b": "Yağış doğuya kayıyor, kar sürüyor",
-   "o": "29 Aralık'ta Karadeniz kıyısında yağmur, Doğu Anadolu'da kar bekleniyor.",
-   "ne": "Tahminlere göre Erzurum, Kars, Ağrı, Van ve Hakkâri çevresinde kar yağacak. Doğuda gece sıcaklığı yer yer eksi 10 dereceye inebilir. Batı ve güneyde yağış azalıyor ama iller için tahminler kaynaktan kaynağa değişiyor.",
-   "neden": "Doğuda yola çıkacakların buzlanmaya karşı güncel uyarıları izlemesi iyi olur.",
-   "k": "ulusal.com.tr",
-   "u": "https://www.ulusal.com.tr/yurt/meteoroloji-29-aralik-sali-raporunu-acikladi-yagis-batidan-cekiliyor-23-ilde-saganak-ve-kar-suruyor-15107003",
-   "dev": "-10 derece",
-   "il": "Erzurum",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "kpss",
@@ -233,7 +898,6 @@
    "k": "Haber Ege",
    "u": "https://www.haberege.com.tr/kpss-20262-yerlestirme-sonuclari-aciklandi-3-bin-778-kisi-yerlesti-8643580",
    "dev": "402'de 1",
-   "saat": "15.30",
    "tablo": {
     "baslik": "Yerleşen aday sayısı",
     "mac": [
@@ -251,34 +915,8 @@
      ]
     ]
    },
-   "ilk": "2026-12-28"
-  },
-  {
-   "id": "egedeprem",
-   "kat": "Türkiye",
-   "onem": 1,
-   "b": "Ege Denizi'nde bir günde dört deprem",
-   "o": "28 Aralık'taki en büyük sarsıntı 4,8'di. Merkez, Datça'dan 144 kilometre uzaktaydı.",
-   "ne": "AFAD'a göre 4,8'lik deprem 10,9 kilometre derinlikte oldu. Aynı gün büyüklükleri 4,5 ile 4,8 arasında değişen dört deprem kaydedildi.",
-   "neden": "Haberde can kaybı ya da hasar bildirilmedi.",
-   "k": "TRT Haber",
-   "u": "https://www.trthaber.com/haber/gundem/ege-denizinde-48-buyuklugunde-deprem-968147.html",
-   "dev": "4,8",
-   "saat": "14.26",
-   "ilk": "2026-12-28"
-  },
-  {
-   "id": "girdev",
-   "kat": "Türkiye",
-   "onem": 1,
-   "b": "Muğla'da karda mahsur kalan 10 kişi kurtarıldı",
-   "o": "Seydikemer'in 1.800 metredeki Girdev Yaylası'nda kar yer yer bir metreyi aştı.",
-   "ne": "Büyükşehir ekipleri kapanan yolu iş makineleriyle açtı. Yaylada kalan 10 kişiye ve altı araca ulaşıldı.",
-   "neden": "Kar, Isparta ve Konya'nın bazı ilçelerinde de okulları aksattı.",
-   "k": "TRT Haber",
-   "u": "https://www.trthaber.com/haber/turkiye/muglada-yaylada-mahsur-kalan-10-kisi-kurtarildi-968061.html",
-   "dev": "1.800 metre",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "aslanpark",
@@ -292,7 +930,8 @@
    "u": "https://www.bbc.com/turkce/articles/cmlyy4ndlq15o",
    "dev": "56 bin imza",
    "il": "İstanbul",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "istanbulsu",
@@ -331,7 +970,8 @@
      ]
     ]
    },
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "cip",
@@ -352,7 +992,8 @@
     "url": "https://commons.wikimedia.org/wiki/File:EPROM_Microchip_SuperMacro.jpg",
     "yer": "50% 50%"
    },
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "yeniyil",
@@ -365,7 +1006,8 @@
    "k": "TRT Haber",
    "u": "https://www.trthaber.com/haber/ekonomi/yeni-yilda-bircok-duzenleme-devreye-girecek-968115.html",
    "dev": "1 Ocak",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "iskur",
@@ -378,7 +1020,8 @@
    "k": "TRT Haber",
    "u": "https://www.trthaber.com/haber/ekonomi/bakan-isikhan-duyurdu-iskur-programlarindaki-gunluk-odeme-yuzde-30-artti-968144.html",
    "dev": "1.790 TL",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "avm",
@@ -391,7 +1034,8 @@
    "k": "TRT Haber",
    "u": "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligindan-avmlere-ibadet-genelgesi-968079.html",
    "dev": "Genelge",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "ikinciel",
@@ -404,22 +1048,8 @@
    "k": "Webtekno",
    "u": "https://www.webtekno.com/ikinci-elde-fiyati-en-cok-artan-ve-dusen-otomobiller-h231322.html",
    "dev": "Oto pazarı",
-   "ilk": "2026-12-28"
-  },
-  {
-   "id": "satranc",
-   "kat": "Spor",
-   "onem": 2,
-   "b": "Hızlı satrançta sürpriz şampiyon: 20 yaşındaki Pranav",
-   "o": "Hintli oyuncu İstanbul'daki son turda Praggnanandhaa'yı yendi, Carlsen'i geride bıraktı.",
-   "ne": "Altı kez şampiyon olan Magnus Carlsen, son turda Nodirbek Abdusattorov ile berabere kaldı. Kadınlarda kupayı Çinli Lei Tingjie kazandı, Kateryna Lagno ikinci oldu.",
-   "neden": "Pranav Venkatesh, bu unvanı Viswanathan Anand'dan sonra kazanan ikinci Hintli.",
-   "k": "Asianet Newsable",
-   "u": "https://newsable.asianetnews.com/sports/pranav-venkatesh-crowned-2026-world-rapid-champion-in-dramatic-final-articleshow-analibv",
-   "dev": "Pranav V",
-   "il": "İstanbul",
-   "sira": "Yıldırım satranç şampiyonası 29 ve 30 Aralık'ta aynı salonda.",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "kadinkupa",
@@ -432,8 +1062,8 @@
    "k": "Yeniçağ",
    "u": "https://www.yenicaggazetesi.com/ertelenen-finalde-galatasaray-fenerbahceyi-55-51-yenerek-turkiye-kupasini-kazandi-1100391h.htm",
    "dev": "55-51",
-   "saat": "18.00",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "ardagol",
@@ -446,64 +1076,8 @@
    "k": "NTV Sporskor",
    "u": "https://www.ntv.com.tr/sporskor/galeri-la-ligada-yilin-golu-arda-gulerden-1757673",
    "dev": "70 metre",
-   "ilk": "2026-12-28"
-  },
-  {
-   "id": "sengun",
-   "kat": "Spor",
-   "onem": 1,
-   "b": "Alperen Şengün'den 36 sayı, 18 ribaunt",
-   "o": "Rockets yine de eksik kadrolu Thunder'a 119-102 yenildi.",
-   "ne": "Şengün yaklaşık 40 dakika sahada kaldı, 4 asist ve 2 blok ekledi. Kevin Durant 18 sayıda kaldı. Oklahoma City'de yıldız oyuncu Gilgeous-Alexander yoktu.",
-   "neden": "Adem Bona'nın takımı 76ers ise Clippers'ı 119-117 yendi.",
-   "k": "NTV Sporskor",
-   "u": "https://www.ntv.com.tr/sporskor/alperen-sengunun-36-sayilik-sovu-yetmedi-rockets-maglup-oldu-1757596",
-   "dev": "36 sayı",
-   "ilk": "2026-12-28"
-  },
-  {
-   "id": "premierlig",
-   "kat": "Spor",
-   "onem": 1,
-   "b": "Arsenal takıldı, Chelsea ve United kazandı",
-   "o": "Crystal Palace, lidere 80. dakikada bulduğu golle bir puan bıraktırdı.",
-   "ne": "João Pedro üç gol atınca Chelsea, Coventry'yi 3-1 yendi. Manchester United ise Tielemans ve Rashford'un golleriyle Nottingham Forest'ı 2-0 geçti.",
-   "neden": "Palace'ın teknik direktörü Frank, Arsenal'in golünde elle oynama olduğunu savundu.",
-   "k": "BBC Sport",
-   "u": "https://www.bbc.co.uk/sport/football/live/cqgkk72m5rlnt",
-   "dev": "1-1",
-   "tablo": {
-    "baslik": "27 Aralık sonuçları",
-    "mac": [
-     [
-      "Coventry - Chelsea",
-      "1-3"
-     ],
-     [
-      "Man. United - Forest",
-      "2-0"
-     ],
-     [
-      "C. Palace - Arsenal",
-      "1-1"
-     ]
-    ]
-   },
-   "sira": "Yeni hafta 29 Aralık'ta başlıyor. Hull City, Leeds'i ağırlayacak.",
-   "ilk": "2026-12-28"
-  },
-  {
-   "id": "euroleague",
-   "kat": "Spor",
-   "onem": 2,
-   "b": "EuroLeague'de Türk takımlarına zorlu hafta",
-   "o": "Fenerbahçe 29 Aralık'ta Panathinaikos'u, Efes 30 Aralık'ta Barcelona'yı ağırlıyor.",
-   "ne": "Fenerbahçe ikinci, Panathinaikos üçüncü sırada. Beşiktaş ise 30 Aralık'ta Almanya'da Bayern Münih ile oynayacak. Maçlar 2026'nın son EuroLeague karşılaşmaları.",
-   "neden": "İlk altı takım doğrudan play-off'a çıkıyor. 7 ile 10. sıradakiler eleme oynuyor.",
-   "k": "BirGün",
-   "u": "https://www.birgun.net/haber/euroleague-de-yilin-son-maclari-haftanin-programi-754470",
-   "dev": "20. hafta",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "kupa",
@@ -553,7 +1127,8 @@
      ]
     ]
    },
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "valorant",
@@ -566,20 +1141,8 @@
    "k": "Fotomaç",
    "u": "https://www.fotomac.com.tr/digersporlar/2026/12/28/yilin-son-kupasi-fut-esportsun-tesfed-turkiye-kupasi-2026da-sampiyon-belli-oldu",
    "dev": "3-0",
-   "ilk": "2026-12-28"
-  },
-  {
-   "id": "alien",
-   "kat": "Espor ve oyun",
-   "onem": 1,
-   "b": "Alien: Isolation 24 saatliğine ücretsiz",
-   "o": "Korku oyunu 29 Aralık saat 19.00'a kadar Epic Games Store'da bedava.",
-   "ne": "Normal fiyatı 379 lira olan oyunu bu süre içinde hesabına ekleyen, sonra da saklayabiliyor. Oyunda Ellen Ripley'nin kızı Amanda, bir uzay istasyonunda yaratıktan kaçıyor.",
-   "neden": "Türkçe dil desteği yok. Oyun, mağazanın yıl sonu kampanyasının on üçüncüsü.",
-   "k": "ShiftDelete",
-   "u": "https://shiftdelete.net/alien-isolation-epic-games-ucretsiz",
-   "dev": "0 TL",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "mario",
@@ -592,7 +1155,8 @@
    "k": "ShiftDelete",
    "u": "https://shiftdelete.net/super-mario-bros-yeni-acik-jenerik-isinlanma",
    "dev": "56,8 saniye",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "megaspeed",
@@ -605,7 +1169,8 @@
    "k": "BBC News",
    "u": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
    "dev": "576 sunucu",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "samsung",
@@ -618,29 +1183,8 @@
    "k": "Webtekno",
    "u": "https://www.webtekno.com/samsung-siber-saldiri-h231277.html",
    "dev": "1.625 kayıt",
-   "ilk": "2026-12-28"
-  },
-  {
-   "id": "iss",
-   "kat": "Bilim ve sağlık",
-   "onem": 2,
-   "b": "Uzay istasyonuna yeni soğutma pompası takıldı",
-   "o": "Astronotlar sıkışan hattı söktü. İş için bir yürüyüş daha gerekiyor.",
-   "ne": "Anil Menon ve Joshua Kutryk, 27 Aralık'ta bozuk pompayı çıkarıp yedeğini yerleştirdi. Yer ekibi motoru birkaç saniye çalıştırdı, deneme başarılı oldu.",
-   "neden": "İstasyon şimdilik tek soğutma hattıyla çalışıyor. Kutryk dört yürüyüşle Kanada rekorunu kırdı.",
-   "k": "SpaceQ",
-   "u": "https://spaceq.ca/iss-cooling-pump-spare-installed-kutryk-spacewalk/",
-   "dev": "NASA",
-   "foto": {
-    "src": "foto/iss.jpg",
-    "alt": "Uzay yürüyüşündeki astronot",
-    "yazi": "Arşiv: NASA astronotu Chris Williams uzay yürüyüşünde, Mart 2026.",
-    "kredi": "NASA, kamu malı",
-    "url": "https://commons.wikimedia.org/wiki/File:NASA_astronaut_Chris_Williams_during_a_spacewalk_outside_the_International_Space_Station_(iss074e040292).jpg",
-    "yer": "50% 40%"
-   },
-   "sira": "Soğutma hatlarını bağlayacak üçüncü yürüyüş en erken 29 Aralık'ta.",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "belcika",
@@ -654,7 +1198,8 @@
    "u": "https://www.trthaber.com/haber/dunya/belcikada-grip-covid-19-ve-rsvnin-ayni-donemde-yayilmasi-saglik-sistemini-zorluyor-968151.html",
    "dev": "27,5",
    "sira": "Yeni rapor 6 Ocak'ta yayımlanacak.",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "bouba",
@@ -667,7 +1212,8 @@
    "k": "BBC News Türkçe",
    "u": "https://www.bbc.com/turkce/articles/cqp88mg56my1o",
    "dev": "Kiki / bouba",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "usta",
@@ -680,7 +1226,8 @@
    "k": "ShiftDelete",
    "u": "https://shiftdelete.net/netflix-usta-dizisi-yayin-tarihi",
    "dev": "28 Ocak",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "muze",
@@ -693,7 +1240,8 @@
    "k": "TRT Haber",
    "u": "https://www.trthaber.com/haber/kultur-sanat/muzelere-bu-yil-11-bin-300-eser-daha-kazandirildi-968032.html",
    "dev": "11.300 eser",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "hamilton",
@@ -706,7 +1254,8 @@
    "k": "Euronews Türkçe",
    "u": "https://tr.euronews.com/2026/12/28/duneun-ardindan-hamilton-muzikali-de-cinde-sansure-takildi",
    "dev": "Hamilton",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "navigasyon",
@@ -719,7 +1268,8 @@
    "k": "TRT Haber",
    "u": "https://www.trthaber.com/haber/turkiye/navigasyona-uydular-camura-saplandilar-968155.html",
    "dev": "4 saat",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "degirmen",
@@ -732,7 +1282,8 @@
    "k": "NTV",
    "u": "https://www.ntv.com.tr/yasam/dort-degirmenden-biri-kaldi-300-yillik-miras-yasatiliyor-1757332",
    "dev": "300 yıl",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "bhv",
@@ -745,7 +1296,8 @@
    "k": "BBC News",
    "u": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro",
    "dev": "1856",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "barselona",
@@ -758,7 +1310,8 @@
    "k": "Euronews Türkçe",
    "u": "https://tr.euronews.com/2026/12/28/barcelona-kruvaziyer-yolcu-vergisi-2030a-kadar-yuzde-173-artacak",
    "dev": "30 avro",
-   "ilk": "2026-12-28"
+   "ilk": "2026-12-28",
+   "dun": 1
   },
   {
    "id": "hizbullah",
@@ -775,475 +1328,6 @@
    "ilk": "2026-12-27",
    "dun": 1,
    "gunc": "2026-12-28"
-  },
-  {
-   "id": "israil",
-   "kat": "Dünya",
-   "onem": 2,
-   "b": "Tel Aviv'de hükümet karşıtı gösteride çatışma",
-   "o": "Ambulans servisi 123 kişiye müdahale etti. Polis 29 kişiyi gözaltına aldı.",
-   "ne": "Netanyahu yanlısı yüzlerce sağcı gösterici 26 Aralık'ta polis engelini aşıp kentin ana otoyoluna çıktı. Polis ses bombası kullandı. Yaralananların 37'si polis.",
-   "neden": "Netanyahu, Eisenkot hükümeti düşene kadar gösterilerin süreceğini söylüyor. Eisenkot ise protesto hakkını desteklediğini ama kışkırtmaya izin vermeyeceklerini belirtiyor.",
-   "k": "BBC News",
-   "u": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
-   "dev": "123 yaralı",
-   "ilk": "2026-12-27",
-   "dun": 1
-  },
-  {
-   "id": "nijerya",
-   "kat": "Dünya",
-   "onem": 2,
-   "b": "Nijerya'da iki günde ikinci yardım izdihamı",
-   "o": "Bauchi kentinde Noel yardımı bekleyen kalabalıkta en az 20 kişi öldü.",
-   "ne": "Binlerce kişi 26 Aralık'ta yiyecek ve hediye almak için eyalet hükümet konağında toplandı. Kalabalık ana kapıya yüklenince insanlar ezildi. Vali ölü sayısını 20, polis 21 olarak açıkladı. Bir gün önce Calabar'da 19 kişi ölmüştü.",
-   "neden": "Uluslararası Af Örgütü, izdihamları artan yoksulluğa ve gıda fiyatlarına bağlıyor.",
-   "k": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days",
-   "dev": "Bauchi",
-   "sira": "Polis olayın nasıl yaşandığını araştırıyor.",
-   "ilk": "2026-12-27",
-   "dun": 1
-  },
-  {
-   "id": "cad",
-   "kat": "Dünya",
-   "onem": 2,
-   "b": "Çad'da Boko Haram saldırısı: 56 asker öldü",
-   "o": "Ordu, Çad Gölü yakınındaki çatışmada 145 askerin de yaralandığını açıkladı.",
-   "ne": "24 Aralık'taki saldırının ardından çatışma beş saat sürdü. Ordu, 200'den fazla militanın öldürüldüğünü öne sürüyor. Cumhurbaşkanı Deby, saldırganların Nijer'e kaçtığını ve operasyonların süreceğini söyledi. Türkiye saldırıyı kınadı.",
-   "neden": "Çad Gölü çevresinde silahlı grupların saldırıları son dönemde yeniden arttı.",
-   "k": "BBC News",
-   "u": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
-   "dev": "Çad",
-   "ilk": "2026-12-27",
-   "dun": 1
-  },
-  {
-   "id": "kktc",
-   "kat": "Dünya",
-   "onem": 2,
-   "b": "Kuzey Kıbrıs'ta CTP ile TDP hükümet kuruyor",
-   "o": "İki parti de federasyondan yana. Kabine 29 Aralık'ta Cumhurbaşkanı Erhürman'a sunulacak.",
-   "ne": "Sıla Usar İncirli'nin lideri olduğu CTP, 6 Aralık seçiminde 50 sandalyenin 25'ini aldı. Çoğunluk için bir sandalye eksik kalınca üç milletvekilli TDP ile anlaştı.",
-   "neden": "2019'dan bu yana ilk kez hem cumhurbaşkanı hem hükümet federasyonu savunacak. Önceki iktidar iki devletli çözümden yanaydı.",
-   "k": "DW Türkçe",
-   "u": "https://www.dw.com/tr/kuzey-kıbrıs-ta-birleşme-yanlısı-partiler-koalisyon-hükümeti-kuruyor/a-80297848",
-   "dev": "KKTC",
-   "sira": "Güven oylaması 9 Ocak'ta.",
-   "ilk": "2026-12-27",
-   "dun": 1
-  },
-  {
-   "id": "van",
-   "kat": "Türkiye",
-   "onem": 2,
-   "b": "Muradiye'de hasar tespiti bitti, okullar tatil",
-   "o": "Van'daki depremlerin ardından 19 bin 403 bağımsız bölüm incelendi.",
-   "ne": "Çevre Bakanı Kurum, hasarın daha çok köylerdeki kerpiç evlerde ve ahırlarda olduğunu açıkladı. Valiliğin önceki açıklamasında 1.308 bölüm ağır hasarlı ya da yıkık sayılmıştı. İlçede okullar 28 Aralık-1 Ocak arasında kapalı.",
-   "neden": "Muradiye 20 ve 21 Aralık'ta 5,7 ve 5,4 büyüklüğünde iki depremle sarsıldı.",
-   "k": "TRT Haber",
-   "u": "https://www.trthaber.com/haber/gundem/vanda-hasar-tespit-calismalari-tamamlandi-968016.html",
-   "dev": "19.403",
-   "il": "Van",
-   "sira": "Sonuçlar 28 Aralık'tan itibaren e-Devlet'te ve kaymakamlıklarda görülebilecek.",
-   "ilk": "2026-12-27",
-   "dun": 1
-  },
-  {
-   "id": "uludag",
-   "kat": "Türkiye",
-   "onem": 2,
-   "b": "Uludağ'da telesiyej durdu, 64 kişi kurtarıldı",
-   "o": "Arıza nedeniyle havada kalan tatilcilerin tamamı güvenle indirildi.",
-   "ne": "26 Aralık'taki kurtarma çalışmasına yaklaşık 100 görevli katıldı. AFAD, jandarma ve itfaiyeye otellerin ekipleri de destek verdi. Ölen ya da yaralanan olmadı.",
-   "neden": "Aynı bölgede 31 Ocak'ta da bir telesiyej arızalanmış, 51 kişi mahsur kalmıştı.",
-   "k": "Euronews Türkçe",
-   "u": "https://tr.euronews.com/2026/12/26/uludagda-telesiyej-arizasi-mahsur-kalan-64-kisi-kurtarildi",
-   "dev": "64 kişi",
-   "il": "Bursa",
-   "ilk": "2026-12-27",
-   "dun": 1
-  },
-  {
-   "id": "bahceli",
-   "kat": "Siyaset",
-   "onem": 2,
-   "b": "Bahçeli'den 2027 için 11 ilkelik barış çağrısı",
-   "o": "MHP lideri, 2027'nin barış yılı olmasını isteyen bir belge yayımladı.",
-   "ne": "Belgede Ankara merkezli bir Küresel Barış Komisyonu ile Türkiye, Irak, Suriye ve Mısır'ın öncülük edeceği bir Kudüs Paktı öneriliyor. Bahçeli, barış çağrısının savunmadan vazgeçmek anlamına gelmediğini de vurguluyor.",
-   "neden": "Metnin merkezinde, hükümetin “Terörsüz Türkiye” adını verdiği süreç var.",
-   "k": "TRT Haber",
-   "u": "https://www.trthaber.com/haber/gundem/bahceli-2027-baris-yili-olsun-ilk-adima-talibiz-968012.html",
-   "dev": "11 ilke",
-   "ilk": "2026-12-27",
-   "dun": 1
-  },
-  {
-   "id": "kilicdaroglu",
-   "kat": "Siyaset",
-   "onem": 2,
-   "b": "Kılıçdaroğlu siyaseti bırakmak için şart koştu",
-   "o": "CHP lideri tarih vermedi, önce partideki hedeflerine ulaşması gerektiğini söyledi.",
-   "ne": "Kılıçdaroğlu 26 Aralık'ta Adana'da gazetecilerin sorularını yanıtladı. Partinin önce para ve çıkar ilişkilerinden arınması gerektiğini savundu. Bırakınca CHP üyesi olarak devam edeceğini belirtti.",
-   "neden": "Aynı görüşteki kişilerin ayrı partilerde olmasının başka partilere yarayacağını da söyledi.",
-   "k": "12punto",
-   "u": "https://12punto.com.tr/siyaset/chp-genel-baskani-kilicdaroglu-adanada-konustu-gemi-limana-ulastiktan-sonra-aktif-siyaseti-birakacagim-173514",
-   "dev": "CHP",
-   "il": "Adana",
-   "ilk": "2026-12-27",
-   "dun": 1
-  },
-  {
-   "id": "rekabet",
-   "kat": "Ekonomi",
-   "onem": 2,
-   "b": "27 yeme içme şirketine fiyat soruşturması",
-   "o": "Burger King, Domino's, Starbucks ve Simit Sarayı'nı işleten şirketler de listede.",
-   "ne": "Rekabet Kurulu, zincirlerin bağımsız bayilerin satış fiyatına karışıp karışmadığını inceliyor. Bazı rakiplerin zam oranlarını birlikte belirlediği iddiası da soruşturuluyor. Soruşturma açılması, şirketlerin kuralı çiğnediği anlamına gelmiyor.",
-   "neden": "Kurallara göre merkez, bayiye tavsiye fiyat ya da üst sınır verebiliyor. Sabit ya da en düşük fiyat dayatamıyor.",
-   "k": "Euronews Türkçe",
-   "u": "https://tr.euronews.com/2026/12/26/burger-king-ve-starbucks-dahil-27-tesebbuse-tek-tip-fiyat-sorusturmasi",
-   "dev": "27 şirket",
-   "ilk": "2026-12-27",
-   "dun": 1
-  },
-  {
-   "id": "elektrik",
-   "kat": "Ekonomi",
-   "onem": 2,
-   "b": "Elektrikte tedarikçi seçme sınırı düşüyor",
-   "o": "Serbest tüketici limiti 2027'de 500 yerine 300 kilovatsaat olacak.",
-   "ne": "Enerji Piyasası Düzenleme Kurumu'nun kararı 27 Aralık'ta Resmî Gazete'de yayımlandı. Sınır 2026'da 500 kilovatsaatti.",
-   "neden": "Yıllık tüketimi bu sınırı geçen aboneler elektriğini hangi şirketten alacağını seçebiliyor. Sınır düştükçe daha çok kişi bu hakkı kazanıyor.",
-   "k": "TRT Haber",
-   "u": "https://www.trthaber.com/haber/ekonomi/elektrikte-serbest-tuketici-limiti-300-kilovatsaat-olacak-968013.html",
-   "dev": "300 kWh",
-   "ilk": "2026-12-27",
-   "dun": 1
-  },
-  {
-   "id": "tarim",
-   "kat": "Ekonomi",
-   "onem": 1,
-   "b": "Büyük tarım sayımının sonuçları 29 Aralık'ta",
-   "o": "Yaklaşık 4,2 milyon üretici ve çiftçinin yüzde 96'sıyla görüşüldü.",
-   "ne": "TÜİK ile Tarım Bakanlığı'nın sayımı Temmuz 2025'te başladı. Arazi kullanımı, sulama, hayvan varlığı ve makineler gibi başlıklarda bilgi toplandı.",
-   "neden": "Kurumlar bunu Cumhuriyet tarihinin en kapsamlı tarım sayımı olarak tanımlıyor. Veriler tarım politikalarında kullanılacak.",
-   "k": "TRT Haber",
-   "u": "https://www.trthaber.com/haber/ekonomi/cumhuriyet-tarihinin-en-kapsamli-tarim-sayimi-sonuclari-aciklanacak-967963.html",
-   "dev": "4,2 milyon",
-   "ilk": "2026-12-27",
-   "dun": 1
-  },
-  {
-   "id": "playstation",
-   "kat": "Espor ve oyun",
-   "onem": 2,
-   "b": "PlayStation, oyuncu verisiyle yapay zekâ eğitebilecek",
-   "o": "Yeni gizlilik ilkesinde bu kullanım açıkça yazıyor. Türkiye sayfası da aynı.",
-   "ne": "Sony'nin metni kişisel bilgilerin yapay zekâ modellerini eğitmekte kullanılabileceğini söylüyor ama hangileri olduğunu tek tek saymıyor. İlke, mesajları ve oyun kayıtlarını da toplanan veriler arasında gösteriyor.",
-   "neden": "Ayarlarda yapay zekâ eğitimini kapatan ayrı bir düğme yok. Kişisel reklam ve cihaz verisi gibi başka izinler kapatılabiliyor.",
-   "k": "ShiftDelete",
-   "u": "https://shiftdelete.net/playstation-gizlilik-ilkesi-yapay-zeka-egitimi",
-   "dev": "PlayStation",
-   "ilk": "2026-12-27",
-   "dun": 1
-  },
-  {
-   "id": "paribu",
-   "kat": "Teknoloji",
-   "onem": 2,
-   "b": "Paribu saldırıyı anlattı: her şey bir açıkla başladı",
-   "o": "13,58 milyon dolarlık kripto varlık yaklaşık 12 dakikada çekildi.",
-   "ne": "Ön rapora göre saldırgan, başka bir firmanın güvenlik ürünündeki açıktan girdi ve bir çalışanın GitHub oturum bilgisini ele geçirdi. 39 çekim gerçekleşti, 214'ü engellendi. Şirket, müşteri hesaplarına erişilmediğini ve kaybın bakiyelere yansıtılmadığını söylüyor.",
-   "neden": "Paribu, eksik varlıkların yarısından fazlasını kendi kaynağıyla yerine koyduğunu açıkladı. Şirket, saldırıda yapay zekâ kullanıldığından şüpheleniyor.",
-   "k": "ShiftDelete",
-   "u": "https://shiftdelete.net/paribu-on-bulgu-raporu-saldiri-nasil-yapildi",
-   "dev": "13,58 milyon $",
-   "sira": "Savcılık soruşturması sürüyor.",
-   "ilk": "2026-12-27",
-   "dun": 1
-  },
-  {
-   "id": "hizlitren",
-   "kat": "Teknoloji",
-   "onem": 2,
-   "b": "Millî hızlı tren bütün testlerini tamamladı",
-   "o": "Saatte 225 kilometreye çıkabilen tren, testlerde 36 bin 200 kilometre yol yaptı.",
-   "ne": "Ulaştırma Bakanı Uraloğlu'na göre TÜRASAŞ'ın geliştirdiği sette yaklaşık 300 test yapıldı. Fren, gürültü ve seyir güvenliği de denendi. Kontrol ve sinyal sistemleri ASELSAN'dan.",
-   "neden": "Avrupa standardına göre alınacak belge, trenin kullanıma girmesinin önündeki önemli adımlardan biri.",
-   "k": "TRT Haber",
-   "u": "https://www.trthaber.com/haber/ekonomi/milli-hizli-tren-tum-testlerden-gecti-967976.html",
-   "dev": "225 km/s",
-   "sira": "Raporlar onay kuruluşuna gönderilecek, ardından belgelendirme yapılacak.",
-   "ilk": "2026-12-27",
-   "dun": 1
-  },
-  {
-   "id": "ebola",
-   "kat": "Bilim ve sağlık",
-   "onem": 2,
-   "b": "Kongo'da Ebola'dan ölenler 7 bini aştı",
-   "o": "Hükümet verilerine göre sekiz eyalette yaklaşık 14 bin vaka var.",
-   "ne": "15 Mayıs'ta ilan edilen salgın, ülkenin 17. ve en ağır Ebola salgını. Yeni vakaların çoğu Kuzey Kivu'da görülüyor. Komşu Kenya ise 42 gündür vaka çıkmadığı için salgının orada bittiğini duyurdu.",
-   "neden": "Virüsün Bundibugyo türü için onaylanmış bir aşı ya da tedavi yok. Çatışmalar ve zayıf sağlık sistemi mücadeleyi zorlaştırıyor.",
-   "k": "DW Türkçe",
-   "u": "https://www.dw.com/tr/kongo-da-ebola-dan-ölenlerin-sayısı-7-bini-aştı/a-80298321",
-   "dev": "Ebola",
-   "ilk": "2026-12-27",
-   "dun": 1
-  },
-  {
-   "id": "radyo",
-   "kat": "Bilim ve sağlık",
-   "onem": 2,
-   "b": "İlk kez başka bir gezegenin radyo sinyali yakalandı",
-   "o": "64 ışık yılı uzaktaki dev gezegenin sinyali uzaylılardan değil, kutup ışıklarından geliyor.",
-   "ne": "Araştırmacılar Güney Afrika'daki MeerKAT teleskoplarıyla Beta Pictoris b'yi dört kez gözledi. Sinyalin yıldızdan değil, gezegenden geldiğini gösterdiler.",
-   "neden": "Böylece bir ötegezegenin manyetik alanı hakkında ilk doğrudan bulgu elde edildi. Çalışma henüz hakem denetiminden geçmedi.",
-   "k": "TRT Haber",
-   "u": "https://www.trthaber.com/haber/dunya/otegezegenden-ilk-kez-dogrudan-radyo-sinyali-saptandi-967954.html",
-   "dev": "64 ışık yılı",
-   "sira": "Ekip, yedi dev gezegeni daha aynı yöntemle incelemek istiyor.",
-   "ilk": "2026-12-27",
-   "dun": 1
-  },
-  {
-   "id": "yabanmersini",
-   "kat": "Bilim ve sağlık",
-   "onem": 1,
-   "b": "Yaban mersini beyne giden kanı artırabilir",
-   "o": "65-89 yaş arası 63 kişiyle yapılan deneyde beynin bir bölgesinde yüzde 7 artış görüldü.",
-   "ne": "Katılımcıların yaklaşık yarısı üç ay boyunca her gün bir fincan yaban mersinine denk toz aldı, öbürleri etkisiz bir toz. Artış dikkatle ilgili bir bölgede ölçüldü, beynin genelinde belirgin fark çıkmadı.",
-   "neden": "Çalışmada hafıza ya da düşünme testi yapılmadı. Bu yüzden günlük yaşamda işe yarayıp yaramadığı bilinmiyor.",
-   "k": "TRT Haber",
-   "u": "https://www.trthaber.com/haber/dunya/uc-ay-boyunca-her-gun-yaban-mersini-tuketmek-beyindeki-kan-akisini-artirdi-967955.html",
-   "dev": "%7",
-   "ilk": "2026-12-27",
-   "dun": 1
-  },
-  {
-   "id": "netflix",
-   "kat": "Kültür",
-   "onem": 2,
-   "b": "Netflix'in 2027'de dönecek 20 dizisi belli oldu",
-   "o": "3 Cisim Problemi 14 Ocak'ta, Bridgerton 13 Mayıs'ta yeni sezonuyla geliyor.",
-   "ne": "Listede Wednesday, One Piece, The Night Agent ve Avatar: The Last Airbender da var. Ginny & Georgia'nın dördüncü sezonu 21 Ocak'ta yayımlanacak.",
-   "neden": "En çok merak edilen dizilerden Wednesday için henüz tarih yok.",
-   "k": "ShiftDelete",
-   "u": "https://shiftdelete.net/netflix-2027-donecek-diziler",
-   "dev": "20 dizi",
-   "ilk": "2026-12-27",
-   "dun": 1
-  },
-  {
-   "id": "keup",
-   "kat": "Kültür",
-   "onem": 2,
-   "b": "Köln'ün Türk sokağı belgesel oldu",
-   "o": "Yönetmen Ufuk Cam, Keup Caddesi'ni dokuz bölümde orada yaşayanların gözünden anlatıyor.",
-   "ne": "Alman kanalı ZDF için hazırlanan yapım, caddedeki dükkânların ardındaki göç ve dayanışma hikâyelerini topluyor. Cam da Almanya'da Erzincanlı bir ailede büyüdü.",
-   "neden": "Cadde, aşırı sağcı NSU örgütünün 2004'teki çivili bomba saldırısıyla hafızalara kazınmıştı.",
-   "k": "DW Türkçe",
-   "u": "https://www.dw.com/tr/almanya-daki-o-türk-sokağı-şimdi-belgesel-oldu/a-80287891",
-   "dev": "Keupstrasse",
-   "ilk": "2026-12-27",
-   "dun": 1
-  },
-  {
-   "id": "pervaneler",
-   "kat": "Kültür",
-   "onem": 1,
-   "b": "Ata Demirer'in yeni filmi 8 Ocak'ta sinemada",
-   "o": "Pervaneler'in 36 saniyelik yeni tanıtımı yayımlandı.",
-   "ne": "Komedi, bir film ekibinin gelişiyle karışan sahil kasabasını anlatıyor. Senaryo Ata Demirer'in, yönetmen Hakan Algül. Furkan Andıç ve Algı Eke de başrolde.",
-   "neden": "Film yalnızca sinemalarda gösterilecek.",
-   "k": "ShiftDelete",
-   "u": "https://shiftdelete.net/pervaneler-teaser-fragmani-yayinlandi",
-   "dev": "8 Ocak",
-   "ilk": "2026-12-27",
-   "dun": 1
-  },
-  {
-   "id": "kayipesya",
-   "kat": "Yaşam",
-   "onem": 2,
-   "b": "Havalimanında araç lastiği bile unutuluyor",
-   "o": "İstanbul Havalimanı'nda yılda 110-120 bin eşya sahipsiz kalıyor.",
-   "ne": "Kayıp eşya birimine günde ortalama 350 parça geliyor. En çok gözlük, cep telefonu ve bavul unutuluyor. Listede derin dondurucu ve boru da var. Her 100 eşyadan 77'si için kimse başvurmuyor.",
-   "neden": "Uçağın içinde unutulan eşya havalimanına değil, hava yolu şirketine gidiyor.",
-   "k": "TRT Haber",
-   "u": "https://www.trthaber.com/haber/ekonomi/istanbul-havalimaninda-yilda-110-120-bin-esya-unutuluyor-967972.html",
-   "dev": "350 eşya",
-   "il": "İstanbul",
-   "ilk": "2026-12-27",
-   "dun": 1
-  },
-  {
-   "id": "imsakiye",
-   "kat": "Yaşam",
-   "onem": 1,
-   "b": "2027 ramazan imsakiyeleri yayımlandı",
-   "o": "Diyanet, yurt içi ve yurt dışındaki şehirlerin saatlerini erişime açtı.",
-   "ne": "İmsakiyelere Din İşleri Yüksek Kurulu'nun internet sitesinden, ülke ve şehir seçerek ulaşılabiliyor.",
-   "neden": "Takvimini şimdiden planlamak isteyenler iftar ve sahur saatlerine bakabilir.",
-   "k": "TRT Haber",
-   "u": "https://www.trthaber.com/haber/gundem/ramazan-imsakiyeleri-erisime-acildi-967996.html",
-   "dev": "Ramazan 2027",
-   "ilk": "2026-12-27",
-   "dun": 1
-  },
-  {
-   "id": "peru",
-   "kat": "Dünya",
-   "onem": 2,
-   "b": "Peru'daki heyelanda ölenlerin sayısı 73'e çıktı",
-   "o": "Çamur ve kaya kütlesi, And Dağları'nda bir karayolunun üstüne indi. 71 kişi yaralandı.",
-   "ne": "Heyelan pazartesi günü ülkenin güneyindeki Puno bölgesinde oldu. Yerel yetkililer, kayıpları bulabilmek için hükümetten daha fazla destek istiyor.",
-   "neden": "",
-   "sira": "",
-   "k": "Diari Ara",
-   "u": "https://en.ara.cat/international/73-dead-and-71-injured-new-toll-of-the-avalanche-in-peru_25_5953904.html",
-   "ilk": "2026-12-26",
-   "dun": 1
-  },
-  {
-   "id": "eksi",
-   "kat": "Teknoloji",
-   "onem": 3,
-   "b": "Ekşi Sözlük'te veri sızıntısı: kullanıcı bilgileri çalındı",
-   "o": "Site, bir çalışanın oturumunu ele geçiren saldırganların bazı kişisel verilere ulaştığını açıkladı.",
-   "ne": "Sızan bilgiler arasında e-posta adresleri, kullanıcı adları, doğum tarihleri, son 12 ayın IP kayıtları ve şikâyet edilmiş bazı özel mesajlar var. Saldırı 21 Aralık'ta oldu, ertesi gün fark edildi. Kaç kullanıcının etkilendiği açıklanmadı.",
-   "neden": "Çalınan e-posta adresleri sahte mesajlarla dolandırıcılıkta kullanılabilir. Ekşi Sözlük adına gelen bağlantılara tıklamadan önce iki kez düşün.",
-   "sira": "Site, 28 yılda ilk kez bu çapta bir ihlal yaşadığını belirtip özür diledi. Yasal süreç başladı.",
-   "k": "Euronews Türkçe",
-   "u": "https://tr.euronews.com/2026/12/25/eksi-sozluke-siber-saldiri-kullanici-bilgileri-calindi",
-   "dev": "Ekşi Sözlük",
-   "ilk": "2026-12-26",
-   "dun": 1
-  },
-  {
-   "id": "izmir",
-   "kat": "Türkiye",
-   "onem": 3,
-   "b": "İzmir'de riskli evini yenileyene 875 bin liraya kadar hibe",
-   "o": "Kentsel dönüşüm desteği Resmî Gazete'de yayımlandı. Hibeye ek olarak 875 bin liraya kadar kredi de var.",
-   "ne": "Destek, riskli bulunan yapılardaki ev ve iş yeri sahipleri için. İş yerlerinde hibe ve kredinin üst sınırı 437 bin 500'er lira. Hak sahiplerine ayrıca 125 bin lira tahliye desteği verilecek.",
-   "neden": "1 Ocak 2026'dan önce ruhsat alınan parseller bu destekten yararlanamıyor.",
-   "sira": "Başvuru için önce yeni yapının ruhsatının alınması ve kat irtifakının kurulması gerekiyor.",
-   "k": "İlkses Gazetesi",
-   "u": "https://ilkses.com.tr/izmir/izmir-de-kentsel-donusume-1-milyon-750-bin-tl-destek-472703",
-   "dev": "875 bin TL",
-   "il": "İzmir",
-   "ilk": "2026-12-26",
-   "dun": 1
-  },
-  {
-   "id": "turist",
-   "kat": "Ekonomi",
-   "onem": 2,
-   "b": "Yabancı ziyaretçi sayısı kasımda da düştü",
-   "o": "Türkiye'ye gelen yabancı sayısı bir yılda yüzde 3,5 azalarak 2,7 milyona indi.",
-   "ne": "Ekimde de düşüş yüzde 5,2 olmuştu. Yılın ilk 11 ayında 49 milyon yabancı geldi, bu da geçen yıldan yüzde 2 az. Kasımda en çok ziyaretçi İran'dan geldi, onu Almanya ve Rusya izledi.",
-   "neden": "Turizm, Türkiye'nin en büyük döviz kaynaklarından biri.",
-   "sira": "",
-   "k": "Foreks",
-   "u": "https://www.foreks.com/haber/detay/6b2e24f8f36a95291d7efc9f/PICNEWS/tr/turizmde-kasim-tablosu-belli-oldu-yabanci-ziyaretci-sayisi-geriledi-25-12-26/",
-   "dev": "%3,5 az",
-   "ilk": "2026-12-26",
-   "dun": 1
-  },
-  {
-   "id": "ewc",
-   "kat": "Espor ve oyun",
-   "onem": 2,
-   "b": "League of Legends 2027'de de Esports World Cup'ta",
-   "o": "Oyun, turnuvada dördüncü yılına giriyor. Ev sahibi şehir henüz belli değil.",
-   "ne": "2026'da Paris'te kupayı finalde Karmine Corp'u 3-0 yenen Güney Koreli Dplus KIA almıştı. Şampiyon, 2027'ye doğrudan davetli. Turnuva temmuz ve ağustosta oynanacak.",
-   "neden": "Kupayı bugüne kadar hep Güney Kore takımları aldı: T1, Gen.G ve Dplus KIA.",
-   "sira": "Oyunun öbür büyük turnuvası MSI 2027, İspanya'nın Valensiya kentinde.",
-   "k": "tbreak",
-   "u": "https://tbreak.com/league-of-legends-esports-world-cup-2027/",
-   "dev": "EWC 2027",
-   "ilk": "2026-12-26",
-   "dun": 1
-  },
-  {
-   "id": "bilim26",
-   "kat": "Bilim ve sağlık",
-   "onem": 2,
-   "b": "New York Times yılın 26 bilim başarısını seçti",
-   "o": "Listenin başında, pankreas kanseri hastalarının yaşam süresini iki katına çıkaran bir ilaç var.",
-   "ne": "İkinci sırada, Artemis II astronotlarının Dünya'dan en uzağa gitme rekoru yer alıyor. Üçüncü sırada Türk matematikçi Levent Alpöge var: Alpöge kasımda, 167 yıllık Riemann hipotezini yapay zekâ yardımıyla ispatladığını duyurmuştu.",
-   "neden": "",
-   "sira": "",
-   "k": "Euronews Türkçe",
-   "u": "https://tr.euronews.com/2026/12/25/new-york-times-2026nin-en-havali-26-bilimsel-basarisini-secti-levent-alpoge-de-listede",
-   "dev": "26 başarı",
-   "ilk": "2026-12-26",
-   "dun": 1
-  },
-  {
-   "id": "disci",
-   "kat": "Bilim ve sağlık",
-   "onem": 2,
-   "b": "Neandertaller 59 bin yıl önce diş mi tedavi ediyordu?",
-   "o": "Rusya'daki bir mağarada bulunan azı dişinde bilerek delindiğini düşündüren izler var.",
-   "ne": "Bulgu, Smithsonian araştırmacılarının seçtiği yılın 10 insanlık tarihi keşfi arasında. Listede Endonezya'daki 67 bin 800 yıllık mağara resmi de bulunuyor.",
-   "neden": "Neandertallerin hastalarına baktığı ve bazı bitkileri ilaç gibi kullandığı daha önce de düşünülüyordu.",
-   "sira": "",
-   "k": "Antalya Hürses",
-   "u": "https://www.antalyahurses.com/insanlik-tarihinin-bilinmeyenleri-ortaya-cikiyor-2026nin-en-onemli-10-kesfi/563386",
-   "dev": "59 bin yıl",
-   "ilk": "2026-12-26",
-   "dun": 1
-  },
-  {
-   "id": "yabankedisi",
-   "kat": "Bilim ve sağlık",
-   "onem": 2,
-   "b": "Bir asır sonra ilk kez yeni bir yaban kedisi türü tanımlandı",
-   "o": "Bolivya'da bir ailenin ormanda bulup büyüttüğü yavru, bilinmeyen bir türün ilk örneği çıktı.",
-   "ne": "Leopardus tilcayo adını, And Dağları'ndaki toplulukların kediye verdiği isimden aldı. 2026'da tanımlanan canlılar arasında yeni bir penguen türü ve Taylor Swift'in adını taşıyan böcekler de var.",
-   "neden": "Bilim insanları, böcek türlerinin en fazla beşte birinin tanımlandığını tahmin ediyor.",
-   "sira": "",
-   "k": "Diken",
-   "u": "https://www.diken.com.tr/bilim-dunyasinin-2026da-kesfettigi-hayvanlar/",
-   "dev": "Tilcayo",
-   "ilk": "2026-12-26",
-   "dun": 1
-  },
-  {
-   "id": "batik",
-   "kat": "Kültür",
-   "onem": 2,
-   "b": "Dünyanın bilinen en eski batığı Kekova'da",
-   "o": "Antalya açıklarındaki 5 bin yıllık gemi, 2026'nın öne çıkan keşifleri arasında gösterildi.",
-   "ne": "Geminin ahşabından geriye bir şey kalmamış. Dalgıçlar üç taş çapa ve 30 amfora buldu, geminin yaşı bu kapların biçiminden hesaplandı.",
-   "neden": "",
-   "sira": "",
-   "k": "GZT",
-   "u": "https://www.gzt.com/vitrin/2026-yilinda-damga-vuran-7-kesif-turkiyedeki-batik-da-listede-4293216",
-   "dev": "5 bin yıl",
-   "il": "Antalya",
-   "ilk": "2026-12-26",
-   "dun": 1
-  },
-  {
-   "id": "piyango",
-   "kat": "Yaşam",
-   "onem": 1,
-   "b": "Yılbaşı piyangosunda büyük ikramiye 1 milyar lira",
-   "o": "Çekiliş 31 Aralık'ta. Tam bilet 1.000, yarım 500, çeyrek 250 lira.",
-   "ne": "Bilet fiyatları ve büyük ikramiye geçen yıla göre yüzde 25 arttı. Çekilişte amorti dahil yaklaşık 5,8 milyar lira dağıtılacak.",
-   "neden": "",
-   "sira": "",
-   "k": "Cumhuriyet",
-   "u": "https://www.cumhuriyet.com.tr/ekonomi/2027-milli-piyango-yilbasi-bilet-fiyatlari-belli-oldu-buyuk-ikramiye-1-milyar-tl-2554925",
-   "dev": "1 milyar TL",
-   "ilk": "2026-12-26",
-   "dun": 1
   },
   {
    "id": "asgari",
@@ -1277,650 +1361,493 @@
    "ilk": "2026-12-25"
   },
   {
-   "id": "s400",
+   "id": "izmir",
    "kat": "Türkiye",
    "onem": 3,
-   "b": "S-400'ler elden çıkıyor, Endonezya alımı yalanladı",
-   "o": "Savunma Bakanlığı süreci başlattı ama ülke adı vermedi. Reuters'ın iki kaynağına göre adres Endonezya.",
-   "ne": "Reuters'a konuşan iki kaynak, parçaların paketlendiğini ve sevkiyatın saatler içinde başlayacağını söyledi. Endonezya Savunma Bakanlığı 25 Aralık'ta haberi yalanladı, sevkiyat da alım planı da olmadığını açıkladı.",
-   "neden": "Türkiye'nin 2019'da aldığı bu sistemler ABD yaptırımlarına ve F-35 programından çıkarılmasına yol açmıştı.",
-   "sira": "Bakanlığa göre devir bitince yaptırımların kalkması ve F-35 alımı eş zamanlı yürütülecek.",
-   "k": "Karar",
-   "u": "https://www.karar.com/dunya-haberleri/s-400-bilmecesi-suruyorendonezya-bir-kez-daha-yalanladi-2092589",
-   "dev": "S-400",
-   "foto": {
-    "src": "foto/s400.jpg",
-    "alt": "Kamyon üzerindeki S-400 fırlatıcısı",
-    "yazi": "Arşiv: Moskova'daki bir S-400 fırlatıcısı, 2015.",
-    "kredi": "Соколрус, CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:%D0%A1-400_%C2%AB%D0%A2%D1%80%D0%B8%D1%83%D0%BC%D1%84%C2%BB.JPG",
-    "yer": "50% 60%"
-   },
-   "dun": 1,
-   "ilk": "2026-12-25"
-  },
-  {
-   "id": "kaan",
-   "kat": "Türkiye",
-   "onem": 2,
-   "b": "KAAN'ın yeni prototipi P1 ilk kez uçtu",
-   "o": "Seri üretime esas alınacak ilk prototip, Ankara'dan havalanıp yaklaşık 15 dakika uçtu.",
-   "ne": "P1, 24 Aralık'ta Mürted'den havalandı. Haberlere göre 10 bin feet irtifaya ve 230 knot hıza ulaştı.",
-   "neden": "İlk prototip Şubat 2024'te uçmuştu. P1, seri üretime temel olacak sürümün ilk örneği.",
-   "sira": "Uçuş testleri altı prototiple sürecek.",
-   "k": "Airport Gündem",
-   "u": "https://www.airportgundem.com/kaan-p1-ilk-ucusunu-tamamladi-sirada-seri-uretim-var/",
-   "dev": "KAAN",
-   "foto": {
-    "src": "foto/kaan.jpg",
-    "alt": "KAAN savaş uçağının maketi",
-    "yazi": "Arşiv: KAAN'ın Teknofest'te sergilenen maketi, 2021.",
-    "kredi": "CeeGee, CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:TAI_TF-X(MMU)Mockup_Teknofest2021_(3).jpg",
-    "yer": "50% 45%"
-   },
-   "dun": 1,
-   "ilk": "2026-12-25"
-  },
-  {
-   "id": "yavas",
-   "kat": "Siyaset",
-   "onem": 2,
-   "b": "Yavaş, Özel'i ziyaret etti: bağımsız kalıyor",
-   "o": "Ankara Büyükşehir Belediye Başkanı ne AK Parti'ye ne Yeni Parti'ye geçeceğini söyledi.",
-   "ne": "CHP'den istifa eden Mansur Yavaş, beş ilçe belediye başkanıyla Yeni Parti Genel Başkanı Özgür Özel'i ziyaret etti. Görevine bağımsız devam edeceğini, isteyen ilçe başkanlarının ise Yeni Parti'ye geçebileceğini söyledi.",
-   "neden": "Yavaş'ın hangi partiye yakın duracağı, Ankara'daki dengeler açısından yakından izleniyor.",
-   "sira": "Beş ilçe başkanının kararı bekleniyor.",
-   "k": "BBC Türkçe",
-   "u": "https://www.bbc.com/turkce/articles/cqm22e840pdxo",
-   "foto": {
-    "src": "foto/yavas.jpg",
-    "alt": "Mansur Yavaş",
-    "yazi": "Arşiv: Mansur Yavaş, 2019.",
-    "kredi": "Yıldız Yazıcıoğlu, kamu malı",
-    "url": "https://commons.wikimedia.org/wiki/File:Mansur_Yava%C5%9F_VOA_2019.png",
-    "yer": "50% 20%",
-    "dik": true
-   },
-   "il": "Ankara",
-   "dun": 1,
-   "ilk": "2026-12-25"
-  },
-  {
-   "id": "imamoglu",
-   "kat": "Siyaset",
-   "onem": 2,
-   "b": "İmamoğlu aynı gün iki davada hâkim karşısına çıktı",
-   "o": "Diploma davası 29 Ocak'a, kişisel veri davası 28 Mayıs'a ertelendi.",
-   "ne": "Görevden uzaklaştırılan İBB Başkanı Ekrem İmamoğlu, \"resmî belgede sahtecilik\" davasının altıncı duruşmasına ve kişisel verileri yayma suçlamasıyla açılan davanın ilk duruşmasına katıldı. Hakkındaki davaları absürt olarak niteledi.",
-   "neden": "İmamoğlu, muhalefetin cumhurbaşkanı adayı. İkinci davada iki yıl altı aydan yedi yıla kadar hapis isteniyor.",
-   "sira": "Bir sonraki duruşma 29 Ocak 2027'de.",
-   "k": "BBC Türkçe",
-   "u": "https://www.bbc.com/turkce/articles/c83vvldve99po",
-   "foto": {
-    "src": "foto/imamoglu.jpg",
-    "alt": "Ekrem İmamoğlu",
-    "yazi": "Arşiv: Ekrem İmamoğlu, 2022.",
-    "kredi": "Kurmanbek, CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Ekrem_%C4%B0mamo%C4%9Flu_June_8_2022.jpg",
-    "yer": "50% 18%",
-    "dik": true
-   },
-   "dun": 1,
-   "ilk": "2026-12-25"
-  },
-  {
-   "id": "harc",
-   "kat": "Ekonomi",
-   "onem": 2,
-   "b": "Pasaport ve ehliyet harçları yeni yılda artıyor",
-   "o": "Yeniden değerleme oranı yüzde 27,83. Yeni tutarlar 1 Ocak'ta başlıyor.",
-   "ne": "Bu orana göre 10 yıllık pasaport harcı 13.410 liradan 17.142 liraya, B sınıfı ehliyet harcı 6.754 liradan 8.634 liraya çıkıyor. Telefon kayıt ücreti 69 bin lirayı aşıyor.",
-   "neden": "Trafik cezaları da aynı oranla güncelleniyor. En yüksek hız cezası 30 bin liradan 38 bin 349 liraya çıkıyor.",
-   "sira": "Cumhurbaşkanı bazı kalemlerde oranı değiştirebiliyor. Kesin tutarlar yıl bitmeden netleşir.",
-   "k": "Dünya",
-   "u": "https://www.dunya.com/foto-galeri/ekonomi/2027de-vergi-harc-ve-cezalara-yuzde-2783-zam-pasaport-ehliyet-mtv-ve-imei-kayit-ucretleri-ne-kadar-olacak-galeri-848784",
-   "dun": 1,
-   "ilk": "2026-12-25"
-  },
-  {
-   "id": "findeks",
-   "kat": "Ekonomi",
-   "onem": 1,
-   "b": "Ücretsiz kredi notu için son gün 29 Aralık",
-   "o": "Kampanya yalnızca salı günleri geçerli ve yıl sonunda bitiyor.",
-   "ne": "Findeks'in bireysel üyeleri notlarını ayda en fazla iki kez ücretsiz öğrenebiliyor. Risk raporu kampanyaya dahil değil.",
-   "neden": "",
-   "sira": "",
-   "k": "ShiftDelete",
-   "u": "https://shiftdelete.net/findeks-ucretsiz-kredi-notu-son-gun-29-aralik",
-   "dun": 1,
-   "ilk": "2026-12-25"
-  },
-  {
-   "id": "vct",
-   "kat": "Espor ve oyun",
-   "onem": 2,
-   "b": "Üç Türk takımı ocakta Berlin'de sahnede",
-   "o": "Galatasaray, BBL ve FUT, VALORANT sezonunu 12 takımlı Kickoff turnuvasıyla açıyor.",
-   "ne": "Galatasaray ilk maçını 14 Ocak'ta Mandatory ile, BBL 15 Ocak'ta Fnatic ile oynuyor. FUT Esports ilk turu geçerek ikinci turdan başlıyor.",
-   "neden": "İlk üç takım, şubattaki Masters Seoul turnuvasına gidecek.",
-   "sira": "Büyük final 7 Şubat'ta. Maç saatleri VLR.gg takvimine dayanıyor.",
-   "k": "THESPIKE.GG",
-   "u": "https://www.thespike.gg/valorant/news/vct-emea-2027-everything-you-need-to-know-about-the-new-season/9375",
-   "dev": "Berlin",
-   "dun": 1,
-   "ilk": "2026-12-25"
-  },
-  {
-   "id": "richarlison",
-   "kat": "Spor",
-   "onem": 2,
-   "b": "Richarlison Trabzonspor'da",
-   "o": "Tottenham'a 8 milyon avro, 12 taksitte ödenecek.",
-   "ne": "Trabzonspor, Brezilyalı forvet için kulübü ve oyuncusuyla anlaştığını KAP'a bildirdi. Bonservise şarta bağlı bonuslar da eklenebilecek.",
-   "neden": "Bonservis tek seferde değil altı yıla yayılarak ödeniyor, bu da bütçeye binen yükü bölüyor.",
-   "sira": "Oyuncunun takıma katılıp imza atması bekleniyor.",
-   "k": "beIN Sports",
-   "u": "https://beinsports.com.tr/haber/trabzonspordan-richarlison-icin-resmi-aciklama",
-   "foto": {
-    "src": "foto/richarlison.jpg",
-    "alt": "Richarlison",
-    "yazi": "Arşiv: Richarlison, 2019.",
-    "kredi": "Assembleia Legislativa do Espírito Santo, CC BY 2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Richarlison_%C3%A9_homenageado_na_ALES_(10.July.2019)_08_(cropped).jpg",
-    "yer": "50% 22%",
-    "dik": true
-   },
-   "il": "Trabzon",
-   "dun": 1,
-   "ilk": "2026-12-25"
-  },
-  {
-   "id": "sinav",
-   "kat": "Türkiye",
-   "onem": 1,
-   "b": "Ortak yazılı sınavlar 4-12 Ocak'ta",
-   "o": "Ortaokul ve lise öğrencileri ikinci ortak sınavlara giriyor.",
-   "ne": "Sınavlar 5, 6 ve 7. sınıflarla 9, 10 ve 11. sınıfları kapsıyor. Her biri 40 dakika sürecek.",
-   "neden": "",
-   "sira": "Sınavı kaçıranlar için mazeret sınavları 11-19 Ocak'ta yapılacak.",
-   "k": "TRT Haber",
-   "u": "https://www.trthaber.com/haber/egitim/1-donem-2-ortak-yazili-sinav-tarihleri-belli-oldu-967501.html",
-   "dun": 1,
-   "ilk": "2026-12-25"
+   "b": "İzmir'de riskli evini yenileyene 875 bin liraya kadar hibe",
+   "o": "Kentsel dönüşüm desteği Resmî Gazete'de yayımlandı. Hibeye ek olarak 875 bin liraya kadar kredi de var.",
+   "ne": "Destek, riskli bulunan yapılardaki ev ve iş yeri sahipleri için. İş yerlerinde hibe ve kredinin üst sınırı 437 bin 500'er lira. Hak sahiplerine ayrıca 125 bin lira tahliye desteği verilecek.",
+   "neden": "1 Ocak 2026'dan önce ruhsat alınan parseller bu destekten yararlanamıyor.",
+   "sira": "Başvuru için önce yeni yapının ruhsatının alınması ve kat irtifakının kurulması gerekiyor.",
+   "k": "İlkses Gazetesi",
+   "u": "https://ilkses.com.tr/izmir/izmir-de-kentsel-donusume-1-milyon-750-bin-tl-destek-472703",
+   "dev": "875 bin TL",
+   "il": "İzmir",
+   "ilk": "2026-12-26",
+   "dun": 1
   }
  ],
  "arka": {
-  "id": "mezun99",
-  "b": "99 yaşında üniversite diplomasını aldı",
-  "o": "Ed Cerni, Central Florida Üniversitesi'nin en yaşlı mezunu oldu.",
-  "ne": "Cerni, babası ölünce 13 yaşında okulu bırakıp çalışmaya başlamıştı. 2024'te kalçasını kırınca torunu onu yarım kalan üniversiteye dönmeye ikna etti. Kabul mektubu 99. yaş gününde geldi, geriye iki ders kalmıştı. Törende yaklaşık 8 bin kişi onu ayakta karşıladı.",
-  "neden": "Cerni, diplomasının hedeflerini erteleyen başkalarına da cesaret vermesini umuyor.",
-  "k": "Good News Network",
-  "u": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/",
-  "dev": "99 yaşında",
+  "id": "carthasta",
+  "b": "78 yaşındaki hasta yerli hücre tedavisiyle taburcu oldu",
+  "o": "Akdeniz Üniversitesi, kendi ürettiği CAR-T tedavisini ilk kez bir lenfoma hastasına uyguladı.",
+  "ne": "Daha önceki tedavilere yanıt vermeyen hastaya hücreler 7 Aralık'ta verildi. Yaklaşık iki hafta gözlemden sonra taburcu edildi, takibi sürüyor. Yöntemde hastanın kendi bağışıklık hücreleri laboratuvarda güçlendirilip kansere karşı geri veriliyor.",
+  "neden": "Merkez, Türkiye'de üniversite bünyesindeki ilk CAR-T altyapısı. 678 kişi başvurdu, şimdilik beş hasta için onay çıktı.",
+  "k": "TRT Haber",
+  "u": "https://www.trthaber.com/haber/saglik/78-yasindaki-kanser-hastasi-yerli-car-t-ile-sagligina-kavustu-968477.html",
+  "dev": "CAR-T",
+  "il": "Antalya",
   "kat": "Arka sayfa",
   "onem": 1
  },
  "piyasa": [
   [
    "Dolar",
-   "51,65 TL",
+   "51,70 TL",
    "Merkez Bankası satış kuru"
   ],
   [
    "Euro",
-   "55,17 TL",
+   "54,88 TL",
    "Merkez Bankası satış kuru"
   ],
   [
    "Sterlin",
-   "66,05 TL",
+   "65,85 TL",
    "Merkez Bankası satış kuru"
   ],
   [
    "Altın (kg)",
-   "6.020.000 TL",
+   "5.930.000 TL",
    "Borsa İstanbul, gün sonu"
   ],
   [
    "BIST 100",
-   "11.043",
-   "28 Aralık kapanışı, yüzde 0,27 düşüş"
+   "11.516,85",
+   "30 Aralık kapanışı, yüzde 0,36 artış"
   ]
  ],
  "manset": [
-  "kuba",
-  "ateskes",
-  "leverkusen",
-  "kadinkupa",
-  "kpss",
-  "cip",
+  "s400",
   "satranc",
+  "ateskes",
+  "google",
+  "koordinasyon",
+  "yilkelime",
+  "metro",
   "iss",
-  "esenyurt"
+  "mtv"
  ],
- "sondakika": "kuba",
+ "sondakika": "ateskes",
  "hava": {
   "İstanbul": [
    [
     "Bugün",
-    61,
-    7,
-    5,
-    100
-   ],
-   [
-    "Salı",
-    61,
-    10,
-    5,
-    98
-   ],
-   [
-    "Çarşamba",
-    2,
-    10,
-    6,
-    0
-   ],
-   [
-    "Perşembe",
     3,
     11,
     5,
     0
+   ],
+   [
+    "Cuma",
+    3,
+    14,
+    7,
+    5
+   ],
+   [
+    "Cumartesi",
+    3,
+    15,
+    12,
+    35
+   ],
+   [
+    "Pazar",
+    3,
+    15,
+    10,
+    5
    ]
   ],
   "Ankara": [
    [
     "Bugün",
-    80,
-    8,
-    5,
-    93
-   ],
-   [
-    "Salı",
-    61,
-    5,
-    1,
-    88
-   ],
-   [
-    "Çarşamba",
     2,
-    4,
+    5,
+    -3,
+    0
+   ],
+   [
+    "Cuma",
+    3,
+    6,
+    -2,
+    0
+   ],
+   [
+    "Cumartesi",
+    3,
+    9,
     0,
     0
    ],
    [
-    "Perşembe",
+    "Pazar",
     2,
-    5,
-    -2,
-    0
+    11,
+    0,
+    4
    ]
   ],
   "İzmir": [
    [
     "Bugün",
-    61,
-    12,
-    5,
-    60
-   ],
-   [
-    "Salı",
-    3,
-    13,
-    4,
-    0
-   ],
-   [
-    "Çarşamba",
-    0,
-    14,
-    3,
-    0
-   ],
-   [
-    "Perşembe",
     1,
     14,
-    4,
+    2,
     0
+   ],
+   [
+    "Cuma",
+    3,
+    17,
+    3,
+    0
+   ],
+   [
+    "Cumartesi",
+    3,
+    16,
+    13,
+    10
+   ],
+   [
+    "Pazar",
+    3,
+    17,
+    13,
+    6
    ]
   ],
   "Bursa": [
    [
     "Bugün",
-    80,
-    7,
-    5,
-    98
-   ],
-   [
-    "Salı",
-    61,
-    9,
-    4,
-    88
-   ],
-   [
-    "Çarşamba",
-    2,
-    10,
     3,
+    12,
+    2,
     0
    ],
    [
-    "Perşembe",
+    "Cuma",
+    3,
+    16,
     2,
-    11,
-    2,
-    0
+    2
+   ],
+   [
+    "Cumartesi",
+    3,
+    18,
+    10,
+    13
+   ],
+   [
+    "Pazar",
+    3,
+    18,
+    7,
+    1
    ]
   ],
   "Antalya": [
    [
     "Bugün",
-    80,
-    18,
-    10,
-    100
-   ],
-   [
-    "Salı",
-    3,
-    17,
-    9,
-    0
-   ],
-   [
-    "Çarşamba",
-    0,
-    17,
-    10,
-    0
-   ],
-   [
-    "Perşembe",
-    1,
+    2,
     17,
     6,
     0
+   ],
+   [
+    "Cuma",
+    3,
+    16,
+    8,
+    0
+   ],
+   [
+    "Cumartesi",
+    61,
+    15,
+    11,
+    21
+   ],
+   [
+    "Pazar",
+    80,
+    15,
+    12,
+    93
    ]
   ],
   "Adana": [
    [
     "Bugün",
-    80,
-    12,
-    9,
-    100
-   ],
-   [
-    "Salı",
-    80,
-    13,
-    7,
-    25
-   ],
-   [
-    "Çarşamba",
-    45,
-    16,
-    5,
-    3
-   ],
-   [
-    "Perşembe",
     3,
     15,
+    5,
+    0
+   ],
+   [
+    "Cuma",
+    2,
+    14,
     4,
+    0
+   ],
+   [
+    "Cumartesi",
+    61,
+    14,
+    8,
+    0
+   ],
+   [
+    "Pazar",
+    3,
+    16,
+    9,
     0
    ]
   ],
   "Konya": [
    [
     "Bugün",
-    61,
-    7,
     2,
-    90
-   ],
-   [
-    "Salı",
-    80,
-    6,
-    1,
-    80
-   ],
-   [
-    "Çarşamba",
-    45,
-    4,
+    5,
     -3,
     0
    ],
    [
-    "Perşembe",
+    "Cuma",
     2,
-    5,
+    7,
+    -2,
+    0
+   ],
+   [
+    "Cumartesi",
+    45,
+    7,
     -3,
+    0
+   ],
+   [
+    "Pazar",
+    45,
+    9,
+    -1,
     0
    ]
   ],
   "Gaziantep": [
    [
     "Bugün",
-    80,
-    8,
-    6,
-    98
-   ],
-   [
-    "Salı",
-    80,
-    8,
-    6,
-    100
-   ],
-   [
-    "Çarşamba",
-    80,
-    10,
-    3,
-    35
-   ],
-   [
-    "Perşembe",
-    0,
+    2,
     9,
     2,
+    0
+   ],
+   [
+    "Cuma",
+    1,
+    10,
+    0,
+    0
+   ],
+   [
+    "Cumartesi",
+    3,
+    7,
+    2,
+    0
+   ],
+   [
+    "Pazar",
+    3,
+    8,
+    3,
     0
    ]
   ],
   "Kayseri": [
    [
     "Bugün",
-    61,
-    10,
-    3,
-    73
-   ],
-   [
-    "Salı",
-    80,
-    6,
     2,
-    98
-   ],
-   [
-    "Çarşamba",
-    85,
     3,
-    1,
-    55
+    -1,
+    0
    ],
    [
-    "Perşembe",
+    "Cuma",
     45,
-    4,
-    -2,
+    6,
+    -4,
+    0
+   ],
+   [
+    "Cumartesi",
+    3,
+    5,
+    -1,
+    0
+   ],
+   [
+    "Pazar",
+    3,
+    8,
+    -1,
     0
    ]
   ],
   "Samsun": [
    [
     "Bugün",
-    61,
-    15,
-    8,
-    68
-   ],
-   [
-    "Salı",
-    61,
-    10,
-    7,
-    100
-   ],
-   [
-    "Çarşamba",
-    80,
-    9,
-    4,
-    65
-   ],
-   [
-    "Perşembe",
-    2,
+    3,
     12,
     4,
+    0
+   ],
+   [
+    "Cuma",
+    3,
+    15,
+    5,
+    0
+   ],
+   [
+    "Cumartesi",
+    3,
+    17,
+    10,
+    0
+   ],
+   [
+    "Pazar",
+    3,
+    19,
+    10,
     0
    ]
   ],
   "Trabzon": [
    [
     "Bugün",
-    3,
-    16,
-    10,
-    20
-   ],
-   [
-    "Salı",
-    61,
-    11,
-    9,
-    100
-   ],
-   [
-    "Çarşamba",
-    80,
-    9,
-    8,
-    100
-   ],
-   [
-    "Perşembe",
     80,
     9,
     4,
-    53
+    28
+   ],
+   [
+    "Cuma",
+    3,
+    10,
+    4,
+    0
+   ],
+   [
+    "Cumartesi",
+    3,
+    14,
+    6,
+    0
+   ],
+   [
+    "Pazar",
+    3,
+    15,
+    8,
+    0
    ]
   ],
   "Diyarbakır": [
    [
     "Bugün",
-    80,
-    11,
-    6,
-    95
-   ],
-   [
-    "Salı",
-    61,
-    8,
-    6,
-    90
-   ],
-   [
-    "Çarşamba",
-    80,
-    8,
-    5,
-    93
-   ],
-   [
-    "Perşembe",
-    2,
+    3,
     10,
     2,
-    10
+    8
+   ],
+   [
+    "Cuma",
+    3,
+    8,
+    0,
+    0
+   ],
+   [
+    "Cumartesi",
+    45,
+    7,
+    -2,
+    0
+   ],
+   [
+    "Pazar",
+    45,
+    7,
+    -1,
+    0
    ]
   ],
   "Erzurum": [
    [
     "Bugün",
     71,
-    1,
     -4,
-    18
-   ],
-   [
-    "Salı",
-    71,
-    -1,
-    -5,
-    10
-   ],
-   [
-    "Çarşamba",
-    71,
-    -2,
-    -5,
-    100
-   ],
-   [
-    "Perşembe",
-    71,
-    -5,
     -11,
-    18
+    20
+   ],
+   [
+    "Cuma",
+    3,
+    -7,
+    -14,
+    0
+   ],
+   [
+    "Cumartesi",
+    3,
+    -5,
+    -13,
+    0
+   ],
+   [
+    "Pazar",
+    3,
+    -3,
+    -9,
+    0
    ]
   ],
   "Van": [
    [
     "Bugün",
-    73,
-    4,
-    -2,
-    80
-   ],
-   [
-    "Salı",
     71,
-    2,
-    -2,
-    78
+    0,
+    -3,
+    93
    ],
    [
-    "Çarşamba",
-    71,
-    2,
-    -2,
-    62
-   ],
-   [
-    "Perşembe",
+    "Cuma",
     71,
     -1,
-    -5,
-    93
+    -7,
+    40
+   ],
+   [
+    "Cumartesi",
+    1,
+    0,
+    -9,
+    0
+   ],
+   [
+    "Pazar",
+    3,
+    0,
+    -6,
+    0
    ]
   ]
  },
@@ -2090,68 +2017,72 @@
     4
    ]
   ],
-  "fikstur": [],
+  "fikstur": [
+   [
+    "15 Ocak 20.00",
+    "Gaziantep FK",
+    "Galatasaray"
+   ],
+   [
+    "16 Ocak 16.00",
+    "Çorum FK",
+    "Konyaspor"
+   ],
+   [
+    "16 Ocak 19.00",
+    "Fenerbahçe",
+    "Amed SF"
+   ],
+   [
+    "17 Ocak 13.30",
+    "Rizespor",
+    "Gençlerbirliği"
+   ],
+   [
+    "17 Ocak 16.00",
+    "Eyüpspor",
+    "Samsunspor"
+   ],
+   [
+    "17 Ocak 16.00",
+    "Erzurumspor",
+    "Trabzonspor"
+   ],
+   [
+    "17 Ocak 19.00",
+    "Göztepe",
+    "Beşiktaş"
+   ],
+   [
+    "18 Ocak 20.00",
+    "Alanyaspor",
+    "Başakşehir"
+   ],
+   [
+    "18 Ocak 20.00",
+    "Kocaelispor",
+    "Kasımpaşa"
+   ]
+  ],
   "fbaslik": "Sıradaki maçlar",
   "u": "https://www.tff.org/default.aspx?pageID=198"
  },
  "takvim": [
   {
-   "t": "2026-12-28",
-   "b": "Muradiye için hasar listeleri e-Devlet'te açılıyor",
-   "id": "van"
-  },
-  {
-   "t": "2026-12-29",
-   "b": "Ücretsiz kredi notu için son gün",
-   "id": "findeks"
-  },
-  {
-   "t": "2026-12-29",
-   "b": "Büyük tarım sayımının sonuçları açıklanıyor",
-   "id": "tarim"
-  },
-  {
-   "t": "2026-12-29",
-   "b": "Kuzey Kıbrıs'ta yeni kabine sunuluyor",
-   "id": "kktc"
-  },
-  {
-   "t": "2026-12-29",
-   "bit": "2026-12-30",
-   "b": "Dünya Yıldırım Satranç Şampiyonası, İstanbul",
-   "id": "satranc"
-  },
-  {
-   "t": "2026-12-29",
-   "b": "Uzay istasyonunda üçüncü tamir yürüyüşü (en erken)",
-   "id": "iss"
-  },
-  {
-   "t": "2026-12-29",
-   "s": "19.00",
-   "b": "Alien: Isolation için ücretsiz süre bitiyor",
-   "id": "alien"
-  },
-  {
-   "t": "2026-12-29",
-   "s": "20.45",
-   "b": "EuroLeague: Fenerbahçe - Panathinaikos",
-   "id": "euroleague"
-  },
-  {
-   "t": "2026-12-30",
-   "s": "20.30",
-   "b": "EuroLeague: Anadolu Efes - Barcelona",
-   "id": "euroleague"
+   "t": "2026-12-31",
+   "b": "Savunma Bakanlığı S-400 ayrıntılarını açıklıyor",
+   "id": "s400"
   },
   {
    "t": "2026-12-31",
-   "b": "Rusya ile Ukrayna arasında yılbaşı ateşkesi",
+   "bit": "2027-01-01",
+   "b": "Rusya ile Ukrayna arasında 48 saatlik ateşkes",
    "id": "ateskes"
   },
   {
    "t": "2026-12-31",
-   "b": "Milli Piyango yılbaşı çekilişi",
+   "s": "18.30",
+   "b": "Milli Piyango yılbaşı çekilişi başlıyor",
    "id": "piyango"
   },
   {
@@ -2172,12 +2103,12 @@
   {
    "t": "2027-01-01",
    "b": "Pasaport ve ehliyet harçları artıyor",
-   "id": "harc"
+   "h": "eski-2026-12-28-harc"
   },
   {
    "t": "2027-01-01",
    "b": "Süper Lig'de ara transfer dönemi başlıyor",
-   "id": "richarlison"
+   "h": "eski-2026-12-28-richarlison"
   },
   {
    "t": "2027-01-01",
@@ -2187,7 +2118,7 @@
   {
    "t": "2027-01-01",
    "b": "Elektrikte yeni serbest tüketici sınırı başlıyor",
-   "id": "elektrik"
+   "h": "eski-2026-12-28-elektrik"
   },
   {
    "t": "2027-01-01",
@@ -2198,7 +2129,7 @@
    "t": "2027-01-04",
    "bit": "2027-01-12",
    "b": "Okullarda ortak yazılı sınavlar",
-   "id": "sinav"
+   "h": "eski-2026-12-28-sinav"
   },
   {
    "t": "2027-01-04",
@@ -2206,19 +2137,51 @@
    "h": "eski-2026-12-26-deneyap"
   },
   {
+   "t": "2027-01-04",
+   "b": "Aralık enflasyonu açıklanıyor",
+   "id": "mtv"
+  },
+  {
+   "t": "2027-01-04",
+   "s": "20.30",
+   "b": "Süper Kupa: Galatasaray - Konyaspor",
+   "id": "superkupa"
+  },
+  {
+   "t": "2027-01-05",
+   "s": "20.30",
+   "b": "Süper Kupa: Trabzonspor - Fenerbahçe",
+   "id": "superkupa"
+  },
+  {
    "t": "2027-01-06",
    "b": "Ortodoks Noeli için üçüncü ateşkes",
    "id": "ateskes"
   },
   {
+   "t": "2027-01-07",
+   "b": "Sağlık Bakanlığı alımında son tercih günü",
+   "id": "saglikalim"
+  },
+  {
+   "t": "2027-01-07",
+   "b": "EuroLeague: Anadolu Efes - Fenerbahçe",
+   "id": "efes"
+  },
+  {
    "t": "2027-01-08",
    "b": "Pervaneler filmi vizyona giriyor",
-   "id": "pervaneler"
+   "h": "eski-2026-12-28-pervaneler"
   },
   {
    "t": "2027-01-09",
    "b": "Kuzey Kıbrıs'ta hükümet için güven oylaması",
    "id": "kktc"
+  },
+  {
+   "t": "2027-01-09",
+   "b": "Süper Kupa finali, Antalya",
+   "id": "superkupa"
   },
   {
    "t": "2027-01-12",
@@ -2229,13 +2192,13 @@
   {
    "t": "2027-01-14",
    "b": "3 Cisim Problemi'nin ikinci sezonu Netflix'te",
-   "id": "netflix"
+   "h": "eski-2026-12-28-netflix"
   },
   {
    "t": "2027-01-14",
    "s": "22.00",
    "b": "VALORANT'ta Galatasaray'ın Berlin'deki ilk maçı",
-   "id": "vct"
+   "h": "eski-2026-12-28-vct"
   },
   {
    "t": "2027-01-15",
@@ -2256,126 +2219,305 @@
   {
    "t": "2027-01-29",
    "b": "İmamoğlu'nun diploma davasında sıradaki duruşma",
-   "id": "imamoglu"
+   "h": "eski-2026-12-28-imamoglu"
   },
   {
    "t": "2027-05-28",
    "b": "İmamoğlu'nun kişisel veri davasında sıradaki duruşma",
-   "id": "imamoglu"
+   "h": "eski-2026-12-28-imamoglu"
   }
  ],
  "rakam": [
   [
-   "55-51",
-   "Galatasaray'a kupayı getiren skor",
-   "kadinkupa"
+   "101-75",
+   "Efes'in Barcelona'yı yendiği skor",
+   "efes"
   ],
   [
-   "3.778 kişi",
-   "KPSS 2026/2 ile kamuya yerleşti",
-   "kpss"
+   "317 bin",
+   "Yılın kelimesi için oy kullananlar",
+   "yilkelime"
   ],
   [
-   "1.790 TL",
-   "İŞKUR programlarında 2027'nin günlük ödemesi",
-   "iskur"
+   "8,34 milyar",
+   "Dünyanın 2027'ye girerkenki nüfusu",
+   "nufus"
   ],
   [
-   "%74",
-   "İstanbul barajlarının doluluğu",
-   "istanbulsu"
+   "3,26 TL",
+   "Motorinde litre başına indirim",
+   "motorin"
   ],
   [
-   "70 metre",
-   "Arda Güler'in ödüllü golünün mesafesi",
-   "ardagol"
+   "1 milyar TL",
+   "Yılbaşı çekilişinin büyük ikramiyesi",
+   "piyango"
   ],
   [
-   "11.300",
-   "Müzelere 2026'da giren eser",
-   "muze"
+   "700 kişi",
+   "Rusya ile Ukrayna'nın takas ettiği esirler",
+   "ateskes"
   ]
  ],
  "test": [
   {
-   "s": "Hızlı satrançta dünya şampiyonu kim oldu?",
+   "s": "Ediz Gürel dünya yıldırım satranç finalinde kime yenildi?",
    "c": [
-    "Magnus Carlsen",
-    "Pranav Venkatesh",
-    "Alexey Sarana"
+    "Hans Niemann",
+    "Yu Yangyi",
+    "Magnus Carlsen"
    ],
-   "d": 1,
-   "a": "20 yaşındaki Hintli, son turda Praggnanandhaa'yı yendi.",
+   "d": 2,
+   "a": "Carlsen şampiyon oldu, Gürel gümüş madalya aldı.",
    "id": "satranc"
   },
   {
-   "s": "Arda Güler'in yılın golü seçilen vuruşu hangi takıma karşıydı?",
+   "s": "Türk Dil Kurumu oylamasında 2026'nın kelimesi ne oldu?",
    "c": [
-    "Elche",
-    "Sevilla",
-    "Getafe"
+    "Gerçeklik",
+    "Umut",
+    "Merhamet"
    ],
    "d": 0,
-   "a": "Gol, 4-1 biten maçın 89. dakikasında geldi.",
-   "id": "ardagol"
+   "a": "Oylamaya 317 binden fazla kişi katıldı.",
+   "id": "yilkelime"
   },
   {
-   "s": "Sırbistan'ın yeni cumhurbaşkanının mesleği ne?",
+   "s": "Türkiye'den ayrılan S-400'leri hangi ülke üretti?",
    "c": [
-    "Avukat",
-    "Gazeteci",
-    "Kimya profesörü"
-   ],
-   "d": 2,
-   "a": "Radomir Saicic 65 yaşında ve öğrenci hareketinin adayıydı.",
-   "id": "sirbistan"
-  },
-  {
-   "s": "Türkiye Kupası finalinde FUT Esports kimi yendi?",
-   "c": [
-    "Eternal Fire",
-    "BBL Esports",
-    "Galatasaray"
-   ],
-   "d": 0,
-   "a": "FUT, VALORANT finalini 3-0 kazandı.",
-   "id": "valorant"
-  },
-  {
-   "s": "Usta dizisi hangi spor dalının şampiyonunu anlatıyor?",
-   "c": [
-    "Güreş",
-    "Bilardo",
-    "Halter"
+    "ABD",
+    "Rusya",
+    "Çin"
    ],
    "d": 1,
-   "a": "Dizi, Semih Saygıner'in hayatından esinleniyor.",
-   "id": "usta"
+   "a": "Türkiye sistemleri 2019'da teslim almıştı.",
+   "id": "s400"
   },
   {
-   "s": "Uzay istasyonunda hangi parça değiştirildi?",
+   "s": "2026'da Türkiye'de sinemada en çok izlenen film hangisi?",
    "c": [
-    "Güneş paneli",
-    "Robot kol",
-    "Soğutma pompası"
+    "Efes'in Sırrı",
+    "2 Aile Arasında",
+    "Oyuncak Hikâyesi 5"
    ],
-   "d": 2,
-   "a": "Hatların bağlanması için bir yürüyüş daha gerekiyor.",
+   "d": 1,
+   "a": "Filmi 3 milyon 62 bin kişi izledi.",
+   "id": "sinema"
+  },
+  {
+   "s": "Uzay istasyonunda hangi sistem onarıldı?",
+   "c": [
+    "Soğutma",
+    "Haberleşme",
+    "Su arıtma"
+   ],
+   "d": 0,
+   "a": "Yeni pompa üç uzay yürüyüşünün sonunda çalıştı.",
    "id": "iss"
   },
   {
-   "s": "Amasra'daki su değirmeni yaklaşık kaç yıldır dönüyor?",
+   "s": "Beşiktaş, EuroLeague'de Bayern Münih'i nasıl yendi?",
    "c": [
-    "100",
-    "300",
-    "500"
+    "Uzatmada",
+    "30 sayı farkla",
+    "Son saniye basketiyle"
+   ],
+   "d": 2,
+   "a": "Anthony Brown'ın basketi skoru 74-72 yaptı.",
+   "id": "efes"
+  },
+  {
+   "s": "Hangi ülke 70 yıl sonra ilk kez yurt dışına evlatlık vermedi?",
+   "c": [
+    "Japonya",
+    "Güney Kore",
+    "Vietnam"
    ],
    "d": 1,
-   "a": "Köydeki dört değirmenden yalnız biri ayakta.",
-   "id": "degirmen"
+   "a": "1950'lerden bu yana yaklaşık 170 bin çocuk gönderilmişti.",
+   "id": "koreevlat"
   }
  ],
  "dosyalar": [
+  {
+   "id": "s400",
+   "baslik": "S-400'ler gitti: F-35 için geriye ne kaldı?",
+   "ozet": "Türkiye, F-35'lerin önünü kapatan Rus füzelerinin ülkeden ayrıldığını açıkladı. Yeni adres hâlâ açıklanmadı.",
+   "kisaca": [
+    "Millî Savunma Bakanlığı, S-400'lerin Türkiye'den ayrıldığını 30 Aralık'ta duyurdu.",
+    "Füzelerin nereye gittiği söylenmedi. Endonezya, alıcı olduğu haberlerini yalanlıyor.",
+    "F-35 hemen gelmiyor. ABD yasası önce belge, sonra 90 gün bekleme istiyor."
+   ],
+   "yillar": [
+    [
+     "2017",
+     "Anlaşma"
+    ],
+    [
+     "2019",
+     "F-35'ten çıkış"
+    ],
+    [
+     "2020",
+     "Yaptırımlar"
+    ],
+    [
+     "2026",
+     "Elden çıkarma"
+    ]
+   ],
+   "cizelge": [
+    [
+     "29 Aralık 2017",
+     "Türkiye ve Rusya anlaşmayı imzaladı. Bedelin yaklaşık 2,5 milyar dolar olduğu bildirildi."
+    ],
+    [
+     "Temmuz 2019",
+     "İlk parçalar Türkiye'ye ulaştı. ABD, birkaç gün sonra Türkiye'yi F-35 programından çıkardığını açıkladı."
+    ],
+    [
+     "Aralık 2019",
+     "ABD Kongresi, S-400'ler Türkiye'nin elinde olduğu sürece F-35 verilmesini yasaklayan yasayı geçirdi."
+    ],
+    [
+     "14 Aralık 2020",
+     "ABD, Savunma Sanayii Başkanlığı'na ve bazı yöneticilerine yaptırım uyguladı. Bu yaptırımlar CAATSA adlı yasaya dayanıyor."
+    ],
+    [
+     "7 Temmuz 2026",
+     "Trump, Ankara'daki NATO zirvesinde yaptırımları kaldırmak istediğini söyledi."
+    ],
+    [
+     "14-15 Aralık 2026",
+     "Trump, G20 zirvesinde Türkiye'nin S-400'leri elden çıkarmayı kabul ettiğini açıkladı. Erdoğan da Endonezya ile temas kurulduğunu, Rusya ile istişare edildiğini söyledi."
+    ],
+    [
+     "24 Aralık 2026",
+     "Milli Savunma Bakanlığı sürecin başladığını duyurdu. Reuters, parçaların Endonezya için paketlendiğini yazdı."
+    ],
+    [
+     "25 Aralık 2026",
+     "Habertürk, sevkiyatın deniz yoluyla başladığını ve 25 ila 45 gün süreceğini bildirdi. Endonezya Savunma Bakanlığı ise sevkiyat haberini yalanladı."
+    ],
+    [
+     "30 Aralık 2026",
+     "Bakanlık sistemlerin artık Türkiye'de olmadığını açıkladı. Bakan Güler, ABD'li mevkidaşına mektup gönderdi."
+    ]
+   ],
+   "kim": [
+    [
+     "Ankara",
+     "Füzeler gitti, mektup yazıldı. Bakanlık alıcı ülkenin adını vermiyor."
+    ],
+    [
+     "Cakarta",
+     "Endonezya, Türkiye'den S-400 almak için bir anlaşma ya da karar bulunmadığını söylüyor."
+    ],
+    [
+     "Washington",
+     "Dışişleri sözcüsü adımı memnuniyetle karşıladı. Bunun F-35 iş birliğinin önünü açabileceğini belirtti."
+    ],
+    [
+     "Moskova",
+     "Kremlin, sistemlerin Rusya'ya değil Türkiye'ye ait olduğunu söyledi. Nereye gittiklerini açıklamayacak."
+    ]
+   ],
+   "belli": [
+    "Bakanlığa göre S-400'ler artık Türkiye'de değil.",
+    "ABD yasası, S-400'ler Türkiye'deyken F-35 satışına izin vermiyor.",
+    "Türkiye için üretilmiş altı F-35 ABD'de depoda bekliyor."
+   ],
+   "belirsiz": [
+    "Füzeleri hangi ülke aldı?",
+    "ABD yaptırımları ne zaman kalkacak?",
+    "Kaç F-35 alınacak, fiyatı ne olacak, ne zaman gelecek?"
+   ],
+   "adim": [
+    [
+     "Ayrıntılar açıklanacak",
+     "Bakanlık, 31 Aralık'taki basın toplantısında bilgi vereceğini duyurdu."
+    ],
+    [
+     "ABD Kongre'ye belge verecek",
+     "Türkiye'nin artık S-400'lere sahip olmadığı ve yeniden almayacağı belgelenecek."
+    ],
+    [
+     "90 gün beklenecek",
+     "Yasak, belgenin sunulmasından 90 gün sonra kaldırılabiliyor."
+    ],
+    [
+     "Satış Kongre'nin önüne gelecek",
+     "NATO üyeleri için 15 günlük inceleme süresi var. Kongre bu sürede satışı durdurmayı deneyebilir."
+    ],
+    [
+     "Pilotlar yeniden eğitilecek",
+     "Türk pilotlar eğitim programından 2019'da ayrılmıştı."
+    ]
+   ],
+   "kaynak": [
+    [
+     "BBC Türkçe, 30 Aralık",
+     "https://www.bbc.com/turkce/articles/c64gg01pv700o"
+    ],
+    [
+     "DW Türkçe, 30 Aralık",
+     "https://www.dw.com/tr/milli-savunma-bakanlığı-s-400-sistemleri-türkiye-den-ayrıldı/a-80318844"
+    ],
+    [
+     "Euronews, ABD'nin açıklaması",
+     "https://tr.euronews.com/2026/12/30/abd-turkiyenin-s-400-kararini-memnuniyetle-karsiliyoruz"
+    ],
+    [
+     "Euronews, Kremlin'in açıklaması",
+     "https://tr.euronews.com/2026/12/30/kremlinden-s-400-aciklamasi-onlar-turkiyeye-ait-sistemler"
+    ],
+    [
+     "BBC Türkçe, 30 Aralık",
+     "https://www.bbc.com/turkce/articles/c64gg01pv700o"
+    ],
+    [
+     "DW Türkçe, 30 Aralık",
+     "https://www.dw.com/tr/milli-savunma-bakanlığı-s-400-sistemleri-türkiye-den-ayrıldı/a-80318844"
+    ],
+    [
+     "Euronews, ABD'nin açıklaması",
+     "https://tr.euronews.com/2026/12/30/abd-turkiyenin-s-400-kararini-memnuniyetle-karsiliyoruz"
+    ],
+    [
+     "Euronews, Kremlin'in açıklaması",
+     "https://tr.euronews.com/2026/12/30/kremlinden-s-400-aciklamasi-onlar-turkiyeye-ait-sistemler"
+    ],
+    [
+     "Karar",
+     "https://www.karar.com/dunya-haberleri/s-400-bilmecesi-suruyorendonezya-bir-kez-daha-yalanladi-2092589"
+    ],
+    [
+     "BBC Türkçe",
+     "https://www.bbc.com/turkce/articles/cr1554l0j4y8o"
+    ],
+    [
+     "Reuters, AsiaOne üzerinden",
+     "https://www.asiaone.com/world/turkey-begin-transfer-russian-s-400s-indonesia-coming-hours-sources-say"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20"
+    ],
+    [
+     "Türkiye Today",
+     "https://www.turkiyetoday.com/nation/turkiyes-s-400s-ship-out-to-indonesia-transfer-to-take-up-to-45-days-turkish-media-3235218"
+    ],
+    [
+     "Reuters zaman çizelgesi, Euronews üzerinden",
+     "https://www.euronews.com/2021/10/02/us-turkey-russia-defence-timeline"
+    ],
+    [
+     "Quwa",
+     "https://quwa.org/turkey/turkish-defence-news/trump-says-the-us-will-lift-caatsa-sanctions-on-turkiye/"
+    ]
+   ],
+   "cbaslik": "Buraya nasıl gelindi?"
+  },
   {
    "id": "kuba",
    "baslik": "ABD-Küba: 67 yıllık gerilim nereye gidiyor?",
@@ -3070,177 +3212,10 @@
      "https://www.ferhatsatan.com/asgari-ucret-tablosu-zam-oranlari/"
     ]
    ]
-  },
-  {
-   "id": "s400",
-   "baslik": "S-400'ler: Dokuz yıllık düğüm çözülüyor mu?",
-   "ozet": "Türkiye, F-35'lerin önünü kapatan Rus füzelerini elden çıkarmaya başladığını açıkladı. Ama füzelerin nereye gittiği hâlâ tartışmalı.",
-   "kisaca": [
-    "Milli Savunma Bakanlığı, S-400'lerin sahipliğinden çıkma sürecini başlattığını 24 Aralık'ta duyurdu.",
-    "Reuters'ın kaynakları adresin Endonezya olduğunu söylüyor. Endonezya bunu yalanlıyor.",
-    "Füzeler gitse bile F-35 hemen gelmiyor. ABD yasası önce belge, sonra 90 gün bekleme istiyor."
-   ],
-   "yillar": [
-    [
-     "2017",
-     "Anlaşma"
-    ],
-    [
-     "2019",
-     "F-35'ten çıkış"
-    ],
-    [
-     "2020",
-     "Yaptırımlar"
-    ],
-    [
-     "2026",
-     "Elden çıkarma"
-    ]
-   ],
-   "cizelge": [
-    [
-     "29 Aralık 2017",
-     "Türkiye ve Rusya anlaşmayı imzaladı. Bedelin yaklaşık 2,5 milyar dolar olduğu bildirildi."
-    ],
-    [
-     "Temmuz 2019",
-     "İlk parçalar Türkiye'ye ulaştı. ABD, birkaç gün sonra Türkiye'yi F-35 programından çıkardığını açıkladı."
-    ],
-    [
-     "Aralık 2019",
-     "ABD Kongresi, S-400'ler Türkiye'nin elinde olduğu sürece F-35 verilmesini yasaklayan yasayı geçirdi."
-    ],
-    [
-     "14 Aralık 2020",
-     "ABD, Savunma Sanayii Başkanlığı'na ve bazı yöneticilerine yaptırım uyguladı. Bu yaptırımlar CAATSA adlı yasaya dayanıyor."
-    ],
-    [
-     "7 Temmuz 2026",
-     "Trump, Ankara'daki NATO zirvesinde yaptırımları kaldırmak istediğini söyledi."
-    ],
-    [
-     "14-15 Aralık 2026",
-     "Trump, G20 zirvesinde Türkiye'nin S-400'leri elden çıkarmayı kabul ettiğini açıkladı. Erdoğan da Endonezya ile temas kurulduğunu, Rusya ile istişare edildiğini söyledi."
-    ],
-    [
-     "24 Aralık 2026",
-     "Milli Savunma Bakanlığı sürecin başladığını duyurdu. Reuters, parçaların Endonezya için paketlendiğini yazdı."
-    ],
-    [
-     "25 Aralık 2026",
-     "Habertürk, sevkiyatın deniz yoluyla başladığını ve 25 ila 45 gün süreceğini bildirdi. Endonezya Savunma Bakanlığı ise sevkiyat haberini yalanladı."
-    ]
-   ],
-   "kim": [
-    [
-     "Ankara",
-     "Süreç başladı. Devir bitince yaptırımların kalkması ve F-35 alımı birlikte yürütülecek. Bakanlık alıcı ülkenin adını vermiyor."
-    ],
-    [
-     "Cakarta",
-     "Endonezya Savunma Bakanlığı'na göre ne sevkiyat var ne de satın alma planı. Aynı açıklamayı 15 Aralık'ta da yapmıştı."
-    ],
-    [
-     "Washington",
-     "Trump, Türkiye'nin F-35 alabileceğini söylüyor. Füzelerin nereye gittiğini bildiğini ama açıklamayacağını belirtti."
-    ],
-    [
-     "Moskova",
-     "Kremlin konuyu hassas olarak niteledi ve Ankara ile görüştüğünü doğruladı. Füzelerin başka ülkeye devri için Rusya'nın onayı gerekiyor."
-    ]
-   ],
-   "belli": [
-    "Türkiye süreci resmen başlattı.",
-    "ABD yasası, S-400'ler Türkiye'deyken F-35 satışına izin vermiyor.",
-    "Türkiye için üretilmiş altı F-35 ABD'de depoda bekliyor."
-   ],
-   "belirsiz": [
-    "Füzeleri hangi ülke alacak?",
-    "Rusya resmen onay verdi mi?",
-    "Kaç F-35 alınacak, fiyatı ne olacak, ne zaman gelecek?"
-   ],
-   "adim": [
-    [
-     "Devir tamamlanacak",
-     "Füzelerin ve ilgili parçaların Türkiye'den çıkması gerekiyor."
-    ],
-    [
-     "ABD Kongre'ye belge verecek",
-     "Türkiye'nin artık S-400'lere sahip olmadığı ve yeniden almayacağı belgelenecek."
-    ],
-    [
-     "90 gün beklenecek",
-     "Yasak, belgenin sunulmasından 90 gün sonra kaldırılabiliyor."
-    ],
-    [
-     "Satış Kongre'nin önüne gelecek",
-     "NATO üyeleri için 15 günlük inceleme süresi var. Kongre bu sürede satışı durdurmayı deneyebilir."
-    ],
-    [
-     "Pilotlar yeniden eğitilecek",
-     "Türk pilotlar eğitim programından 2019'da ayrılmıştı."
-    ]
-   ],
-   "kaynak": [
-    [
-     "Karar",
-     "https://www.karar.com/dunya-haberleri/s-400-bilmecesi-suruyorendonezya-bir-kez-daha-yalanladi-2092589"
-    ],
-    [
-     "BBC Türkçe",
-     "https://www.bbc.com/turkce/articles/cr1554l0j4y8o"
-    ],
-    [
-     "Reuters, AsiaOne üzerinden",
-     "https://www.asiaone.com/world/turkey-begin-transfer-russian-s-400s-indonesia-coming-hours-sources-say"
-    ],
-    [
-     "Al Jazeera",
-     "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20"
-    ],
-    [
-     "Türkiye Today",
-     "https://www.turkiyetoday.com/nation/turkiyes-s-400s-ship-out-to-indonesia-transfer-to-take-up-to-45-days-turkish-media-3235218"
-    ],
-    [
-     "Reuters zaman çizelgesi, Euronews üzerinden",
-     "https://www.euronews.com/2021/10/02/us-turkey-russia-defence-timeline"
-    ],
-    [
-     "Quwa",
-     "https://quwa.org/turkey/turkish-defence-news/trump-says-the-us-will-lift-caatsa-sanctions-on-turkiye/"
-    ]
-   ],
-   "cbaslik": "Buraya nasıl gelindi?"
   }
  ],
  "namaz": {
   "İstanbul": {
-   "28": [
-    "06:49",
-    "08:21",
-    "13:10",
-    "15:29",
-    "17:50",
-    "19:16"
-   ],
-   "29": [
-    "06:49",
-    "08:21",
-    "13:11",
-    "15:30",
-    "17:50",
-    "19:17"
-   ],
-   "30": [
-    "06:50",
-    "08:22",
-    "13:11",
-    "15:30",
-    "17:51",
-    "19:18"
-   ],
    "31": [
     "06:50",
     "08:22",
@@ -3251,30 +3226,6 @@
    ]
   },
   "Ankara": {
-   "28": [
-    "06:32",
-    "08:02",
-    "12:55",
-    "15:17",
-    "17:37",
-    "19:02"
-   ],
-   "29": [
-    "06:32",
-    "08:03",
-    "12:55",
-    "15:17",
-    "17:38",
-    "19:03"
-   ],
-   "30": [
-    "06:33",
-    "08:03",
-    "12:56",
-    "15:18",
-    "17:39",
-    "19:04"
-   ],
    "31": [
     "06:33",
     "08:03",
@@ -3285,30 +3236,6 @@
    ]
   },
   "İzmir": {
-   "28": [
-    "06:53",
-    "08:21",
-    "13:18",
-    "15:44",
-    "18:05",
-    "19:28"
-   ],
-   "29": [
-    "06:53",
-    "08:21",
-    "13:18",
-    "15:45",
-    "18:05",
-    "19:28"
-   ],
-   "30": [
-    "06:53",
-    "08:21",
-    "13:19",
-    "15:45",
-    "18:06",
-    "19:29"
-   ],
    "31": [
     "06:53",
     "08:21",
@@ -3319,30 +3246,6 @@
    ]
   },
   "Bursa": {
-   "28": [
-    "06:47",
-    "08:18",
-    "13:10",
-    "15:31",
-    "17:52",
-    "19:17"
-   ],
-   "29": [
-    "06:48",
-    "08:19",
-    "13:11",
-    "15:32",
-    "17:53",
-    "19:18"
-   ],
-   "30": [
-    "06:48",
-    "08:19",
-    "13:11",
-    "15:33",
-    "17:53",
-    "19:19"
-   ],
    "31": [
     "06:48",
     "08:19",
@@ -3353,30 +3256,6 @@
    ]
   },
   "Antalya": {
-   "28": [
-    "06:36",
-    "08:02",
-    "13:04",
-    "15:34",
-    "17:55",
-    "19:16"
-   ],
-   "29": [
-    "06:37",
-    "08:02",
-    "13:04",
-    "15:35",
-    "17:56",
-    "19:16"
-   ],
-   "30": [
-    "06:37",
-    "08:03",
-    "13:05",
-    "15:36",
-    "17:56",
-    "19:17"
-   ],
    "31": [
     "06:37",
     "08:03",
@@ -3387,30 +3266,6 @@
    ]
   },
   "Adana": {
-   "28": [
-    "06:18",
-    "07:44",
-    "12:45",
-    "15:15",
-    "17:36",
-    "18:57"
-   ],
-   "29": [
-    "06:18",
-    "07:44",
-    "12:45",
-    "15:16",
-    "17:37",
-    "18:58"
-   ],
-   "30": [
-    "06:18",
-    "07:44",
-    "12:46",
-    "15:17",
-    "17:38",
-    "18:58"
-   ],
    "31": [
     "06:19",
     "07:45",
@@ -3421,30 +3276,6 @@
    ]
   },
   "Konya": {
-   "28": [
-    "06:30",
-    "07:58",
-    "12:56",
-    "15:24",
-    "17:45",
-    "19:07"
-   ],
-   "29": [
-    "06:31",
-    "07:58",
-    "12:57",
-    "15:25",
-    "17:46",
-    "19:08"
-   ],
-   "30": [
-    "06:31",
-    "07:58",
-    "12:57",
-    "15:26",
-    "17:46",
-    "19:08"
-   ],
    "31": [
     "06:31",
     "07:58",
@@ -3455,30 +3286,6 @@
    ]
   },
   "Gaziantep": {
-   "28": [
-    "06:10",
-    "07:36",
-    "12:37",
-    "15:07",
-    "17:28",
-    "18:49"
-   ],
-   "29": [
-    "06:10",
-    "07:36",
-    "12:37",
-    "15:08",
-    "17:28",
-    "18:49"
-   ],
-   "30": [
-    "06:10",
-    "07:36",
-    "12:38",
-    "15:08",
-    "17:29",
-    "18:50"
-   ],
    "31": [
     "06:11",
     "07:37",
@@ -3489,30 +3296,6 @@
    ]
   },
   "Kayseri": {
-   "28": [
-    "06:20",
-    "07:48",
-    "12:44",
-    "15:10",
-    "17:31",
-    "18:54"
-   ],
-   "29": [
-    "06:20",
-    "07:48",
-    "12:45",
-    "15:11",
-    "17:31",
-    "18:54"
-   ],
-   "30": [
-    "06:20",
-    "07:49",
-    "12:45",
-    "15:11",
-    "17:32",
-    "18:55"
-   ],
    "31": [
     "06:21",
     "07:49",
@@ -3523,30 +3306,6 @@
    ]
   },
   "Samsun": {
-   "28": [
-    "06:20",
-    "07:53",
-    "12:41",
-    "14:59",
-    "17:19",
-    "18:46"
-   ],
-   "29": [
-    "06:20",
-    "07:53",
-    "12:41",
-    "14:59",
-    "17:20",
-    "18:47"
-   ],
-   "30": [
-    "06:21",
-    "07:53",
-    "12:42",
-    "15:00",
-    "17:21",
-    "18:48"
-   ],
    "31": [
     "06:21",
     "07:53",
@@ -3557,30 +3316,6 @@
    ]
   },
   "Trabzon": {
-   "28": [
-    "06:06",
-    "07:38",
-    "12:28",
-    "14:46",
-    "17:07",
-    "18:33"
-   ],
-   "29": [
-    "06:06",
-    "07:39",
-    "12:28",
-    "14:47",
-    "17:08",
-    "18:34"
-   ],
-   "30": [
-    "06:07",
-    "07:39",
-    "12:29",
-    "14:48",
-    "17:08",
-    "18:35"
-   ],
    "31": [
     "06:07",
     "07:39",
@@ -3591,30 +3326,6 @@
    ]
   },
   "Diyarbakır": {
-   "28": [
-    "06:00",
-    "07:27",
-    "12:25",
-    "14:53",
-    "17:14",
-    "18:36"
-   ],
-   "29": [
-    "06:00",
-    "07:27",
-    "12:26",
-    "14:54",
-    "17:15",
-    "18:37"
-   ],
-   "30": [
-    "06:00",
-    "07:27",
-    "12:26",
-    "14:55",
-    "17:15",
-    "18:37"
-   ],
    "31": [
     "06:00",
     "07:28",
@@ -3625,30 +3336,6 @@
    ]
   },
   "Erzurum": {
-   "28": [
-    "05:58",
-    "07:29",
-    "12:21",
-    "14:43",
-    "17:04",
-    "18:29"
-   ],
-   "29": [
-    "05:59",
-    "07:29",
-    "12:22",
-    "14:44",
-    "17:05",
-    "18:30"
-   ],
-   "30": [
-    "05:59",
-    "07:29",
-    "12:22",
-    "14:45",
-    "17:05",
-    "18:30"
-   ],
    "31": [
     "05:59",
     "07:29",
@@ -3659,30 +3346,6 @@
    ]
   },
   "Van": {
-   "28": [
-    "05:48",
-    "07:16",
-    "12:13",
-    "14:39",
-    "17:00",
-    "18:23"
-   ],
-   "29": [
-    "05:48",
-    "07:16",
-    "12:13",
-    "14:40",
-    "17:00",
-    "18:23"
-   ],
-   "30": [
-    "05:48",
-    "07:16",
-    "12:14",
-    "14:40",
-    "17:01",
-    "18:24"
-   ],
    "31": [
     "05:49",
     "07:17",
@@ -3695,28 +3358,21 @@
  },
  "haftasonu": {
   "baslik": "Basketbolda sıradaki maçlar",
-  "k": "BirGün",
-  "u": "https://www.birgun.net/haber/euroleague-de-yilin-son-maclari-haftanin-programi-754470",
+  "k": "NTV Spor",
+  "u": "https://www.ntv.com.tr/sporskor/anadolu-efes-barcelonaya-fark-atti-2026yi-galibiyetle-kapatti-1758041",
   "l": [
    [
-    "2026-12-29",
-    "20.45",
-    "Fenerbahçe",
-    "Panathinaikos",
-    "EuroLeague"
-   ],
-   [
-    "2026-12-30",
-    "20.30",
-    "Anadolu Efes",
+    "2027-01-06",
+    "",
     "Barcelona",
+    "Beşiktaş",
     "EuroLeague"
    ],
    [
-    "2026-12-30",
-    "22.30",
-    "Bayern Münih",
-    "Beşiktaş",
+    "2027-01-07",
+    "",
+    "Anadolu Efes",
+    "Fenerbahçe",
     "EuroLeague"
    ]
   ]
@@ -3750,72 +3406,6 @@
   "u": "https://www.vlr.gg/event/matches/3176/vct-2027-emea-kickoff/"
  },
  "tarihte": {
-  "28": [
-   [
-    "1895",
-    "Lumière kardeşler, Paris'te ilk ücretli film gösterimini yaptı."
-   ],
-   [
-    "1895",
-    "Wilhelm Röntgen, X ışınlarını keşfettiğini duyurdu."
-   ],
-   [
-    "1922",
-    "Çizgi roman yazarı Stan Lee doğdu."
-   ],
-   [
-    "1969",
-    "Linux'u geliştiren Linus Torvalds doğdu."
-   ],
-   [
-    "1997",
-    "Ankara metrosu açıldı."
-   ]
-  ],
-  "29": [
-   [
-    "1845",
-    "Teksas, ABD'nin 28. eyaleti oldu."
-   ],
-   [
-    "1950",
-    "Müzisyen Edip Akbayram doğdu."
-   ],
-   [
-    "1989",
-    "Yazar Václav Havel, Çekoslovakya devlet başkanı seçildi."
-   ],
-   [
-    "1990",
-    "Tramvay İstiklal Caddesi'ne geri döndü."
-   ],
-   [
-    "1992",
-    "Kültür ve Sanat Büyük Ödülü Yaşar Kemal'e verildi."
-   ]
-  ],
-  "30": [
-   [
-    "1517",
-    "Osmanlı ordusu Kudüs'e girdi."
-   ],
-   [
-    "1898",
-    "Gülhane Askerî Tıp Mektebi açıldı."
-   ],
-   [
-    "1922",
-    "Sovyetler Birliği'nin kurulduğu ilan edildi."
-   ],
-   [
-    "1924",
-    "Edwin Hubble, Samanyolu dışında da galaksiler olduğunu duyurdu."
-   ],
-   [
-    "1981",
-    "Galatasaray Eğitim Vakfı kuruldu."
-   ]
-  ],
   "31": [
    [
     "1759",
@@ -3841,63 +3431,63 @@
  },
  "kelime": [
   [
-   "pompa",
-   "iss"
+   "metro",
+   "metro"
   ],
   [
-   "çamur",
-   "navigasyon"
+   "takas",
+   "ateskes"
   ],
   [
-   "aslan",
-   "aslanpark"
+   "nüfus",
+   "nufus"
   ],
   [
-   "hakem",
-   "kadinkupa"
+   "yalan",
+   "yalancilar"
   ],
   [
-   "vergi",
-   "barselona"
+   "robot",
+   "robotkimlik"
   ],
   [
-   "bulut",
-   "samsung"
+   "pasta",
+   "sinoppasta"
   ],
   [
-   "şekil",
-   "bouba"
+   "hücre",
+   "carthasta"
   ]
  ],
  "ara": [
-  "Küba",
-  "KPSS",
+  "S-400",
   "satranç",
-  "Galatasaray",
   "yılbaşı",
-  "Arda Güler",
-  "baraj",
-  "Netflix"
+  "metro",
+  "ateşkes",
+  "motorin",
+  "Beşiktaş",
+  "sinema"
  ],
- "piyasatarih": "28 Aralık 2026 kapanışı",
+ "piyasatarih": "30 Aralık 2026 kapanışı",
  "premier": {
-  "baslik": "Premier Lig, hafta içi",
-  "k": "BBC Sport",
-  "u": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o",
+  "baslik": "Süper Kupa yarı finalleri",
+  "k": "NTV Spor",
+  "u": "https://www.ntv.com.tr/sporskor/trabzonspor-fenerbahce-super-kupa-maci-ne-zaman-iki-takimda-hedef-final-1757507",
   "l": [
    [
-    "2026-12-29",
-    "22.30",
-    "Hull City",
-    "Leeds United",
-    "Premier Lig"
+    "2027-01-04",
+    "20.30",
+    "Galatasaray",
+    "Konyaspor",
+    "Süper Kupa"
    ],
    [
-    "2026-12-30",
-    "",
-    "Aston Villa",
-    "Liverpool",
-    "Premier Lig"
+    "2027-01-05",
+    "20.30",
+    "Trabzonspor",
+    "Fenerbahçe",
+    "Süper Kupa"
    ]
   ]
  },
@@ -3957,6 +3547,17 @@
  },
  "arsiv": [
   {
+   "t": "2026-12-28",
+   "tarih": "28 Aralık 2026, Pazartesi",
+   "n": 90,
+   "b": [
+    "ABD Küba'yı vurdu, Havana ilişkileri kesti",
+    "Ukrayna ilk kez yalnız kendi füzeleriyle vurdu",
+    "Leverkusen'de bina çöktü: 2 ölü, 10 kişi aranıyor",
+    "Olaylı finalin sonunda kupa Galatasaray'ın"
+   ]
+  },
+  {
    "t": "2026-12-27",
    "tarih": "27 Aralık 2026, Pazar",
    "n": 88,
@@ -3989,5 +3590,41 @@
     "Yavaş, Özel'i ziyaret etti: bağımsız kalıyor"
    ]
   }
- ]
+ ],
+ "program": {
+  "k": "CNN Türk",
+  "u": "https://www.cnnturk.com/ekonomi/milli-piyango-yilbasi-cekilisine-kac-gun-kaldi-yilbasi-cekilisi-hangi-gun-saat-kacta-yapilacak-biletler-tukendi-mi-satislar-ne-3511881",
+  "l": [
+   [
+    "18.00",
+    "Milli Piyango: internetten bilet satışı kapanıyor",
+    "Çekiliş",
+    "piyango"
+   ],
+   [
+    "18.30",
+    "Milli Piyango yılbaşı çekilişi başlıyor",
+    "Çekiliş",
+    "piyango"
+   ],
+   [
+    "19.00",
+    "Another Crab's Treasure için son saat",
+    "Oyun",
+    "yengec"
+   ],
+   [
+    "23.15",
+    "Büyük ikramiye çekilişi",
+    "Çekiliş",
+    "piyango"
+   ],
+   [
+    "23.59",
+    "İstanbul'da T1 ve T5'in bazı durakları kapanıyor",
+    "Ulaşım",
+    "metro"
+   ]
+  ]
+ }
 }
