@@ -1,7 +1,7 @@
 {
  "baski": "2026-12-31",
  "tarih": "31 Aralık 2026, Perşembe",
- "guncelleme": "00.26",
+ "guncelleme": "08.03",
  "kategoriler": [
   "Türkiye",
   "Siyaset",
@@ -15,6 +15,187 @@
   "Yaşam"
  ],
  "haberler": [
+  {
+   "id": "erzurumkaza",
+   "kat": "Türkiye",
+   "onem": 3,
+   "saat": "02.30",
+   "b": "Erzurum'da tur otobüsü uçuruma yuvarlandı: 23 ölü",
+   "o": "Diyarbakır'dan Gürcistan'a giden otobüsteki 25 kişi de yaralandı. Bazı yaralıların durumu ağır.",
+   "ne": "Kaza 31 Aralık'ta gece saat 02.30 sıralarında Erzurum-Artvin yolunun Tortum kesiminde oldu. İçinde 45 yolcu ve 3 görevli bulunan otobüs yaklaşık 50 metre aşağı düştü. Araç, aynı firmanın Tiflis'e giden yedi otobüsünden biriydi. Yaralılar Erzurum'daki iki hastanede tedavi görüyor.",
+   "neden": "Yolda kar ve buz vardı. Vali Aydın Baruş, hava ve yol koşullarına uygun sürüş yapılmadığını söyledi ama kesin nedenin incelemeyle belli olacağını ekledi.",
+   "sira": "Savcılık ve trafik ekipleri kazanın nedenini araştırıyor. Sayılar ilk belirlemelere dayanıyor.",
+   "k": "TRT Haber",
+   "u": "https://www.trthaber.com/haber/turkiye/erzurumda-sarampole-devrilen-otobusteki-23-kisi-oldu-968525.html",
+   "dev": "Tortum",
+   "il": "Erzurum",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "karskaza",
+   "kat": "Türkiye",
+   "onem": 2,
+   "b": "Kars'ta cenazeden dönenlerin otomobili devrildi: 3 ölü",
+   "o": "Kağızman'daki kazada üç kişi de ağır yaralandı. Yol kar ve buzla kaplıydı.",
+   "ne": "Otomobil, Aydınkavak köyü yakınlarında sürücünün kontrolünden çıkıp yol kenarından aşağı yuvarlandı. Üç yolcu olay yerinde öldü. Sürücü ile iki yolcu ağır yaralı olarak hastaneye götürüldü.",
+   "neden": "Doğu illerinde kar ve buzlanma sürüyor. Aynı gece Erzurum'da da bir tur otobüsü uçuruma yuvarlandı.",
+   "k": "TRT Haber",
+   "u": "https://www.trthaber.com/haber/turkiye/karsta-otomobil-sarampole-yuvarlandi-3-olu-3-yarali-968521.html",
+   "dev": "Kağızman",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "hakimsavci",
+   "kat": "Türkiye",
+   "onem": 2,
+   "b": "Bin hâkim ve savcı yardımcısı alınacak",
+   "o": "Yazılı sınavı ÖSYM 20-21 Şubat 2027'de yapacak.",
+   "ne": "Adalet Bakanı Akın Gürlek, sınav ilanının yayımlandığını duyurdu. Kadroların 800'ü adli yargıya, 100'ü idari yargıya ayrıldı. Kalan 100 kişi avukatlar arasından seçilecek.",
+   "neden": "Hâkim ve savcı olmak isteyenlerin mesleğe girişi bu yardımcılık sınavından geçiyor.",
+   "sira": "Yazılı sınav 20-21 Şubat 2027'de.",
+   "k": "TRT Haber",
+   "u": "https://www.trthaber.com/haber/gundem/bakan-gurlek-acikladi-1000-hakim-ve-savci-yardimcisi-alinacak-968522.html",
+   "dev": "1.000 kadro",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "aymuye",
+   "kat": "Siyaset",
+   "onem": 2,
+   "b": "Anayasa Mahkemesi'nin yeni üyesi Şükran Doğan",
+   "o": "Cumhurbaşkanı Erdoğan, Danıştay'ın önerdiği üç aday arasından seçimini yaptı.",
+   "ne": "Karar 31 Aralık tarihli Resmî Gazete'de yayımlandı. Danıştay'daki 15 Aralık oylamasında Abdullah Aygün 51, Şükran Doğan 24, Gülay Ölmez 12 oy almıştı. Doğan, haziranda Danıştay üyesi olmuştu, ondan önce Çalışma Bakanlığı'nda hukuk hizmetleri genel müdürüydü.",
+   "neden": "Anayasa Mahkemesi yasaları denetliyor ve bireysel başvuruları karara bağlıyor. Üyeler 12 yıl için seçiliyor.",
+   "k": "10Haber",
+   "u": "https://10haber.net/gundem/anayasa-mahkemesi-uyeligine-sukran-dogan-secildi-769676/",
+   "dev": "AYM",
+   "tablo": {
+    "baslik": "Danıştay'daki oylama",
+    "mac": [
+     [
+      "Abdullah Aygün",
+      "51 oy"
+     ],
+     [
+      "Şükran Doğan",
+      "24 oy"
+     ],
+     [
+      "Gülay Ölmez",
+      "12 oy"
+     ]
+    ]
+   },
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "iranplan",
+   "kat": "Dünya",
+   "onem": 3,
+   "b": "Trump'ın İran'a yeni saldırıları değerlendirdiği bildirildi",
+   "o": "ABD basınına göre Trump, 30 Aralık'ta güvenlik ekibini topladı. Henüz karar vermediği belirtiliyor.",
+   "ne": "New York Times ve Axios'un haberlerine göre toplantı Trump'ın Florida'daki konutunda yapıldı. Axios'a konuşan bir yetkili, yeni bir saldırının İran'ı müzakere masasına döndürmek için düşünüldüğünü söyledi. Beyaz Saray, AFP'nin sorusuna hemen yanıt vermedi.",
+   "neden": "Trump geçen hafta savaşı yeniden başlatma planı olmadığını söylemişti. ABD, birkaç gün önce de Küba'da bir askerî tesisi vurdu.",
+   "sira": "Kongre'nin denetimi gelecek hafta Demokratlara geçiyor.",
+   "k": "Arab News",
+   "u": "https://arabnews.com/middle-east/trump-mulling-new-attacks-on-iran-axios-and-nyt-3018352",
+   "dev": "İran",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "mozambik",
+   "kat": "Dünya",
+   "onem": 2,
+   "b": "Mozambik'te kilise baskını: Piskoposa göre 34 ölü",
+   "o": "Silahlı kişiler 20 Aralık'ta ayin sırasında bir köyü bastı. Kaçırılan bazı kişiler hâlâ kayıp.",
+   "ne": "Lichinga piskoposu BBC'ye 34 kişinin cesedinin bulunduğunu, ayrıca iki kişinin kilisede vurulduğunu söyledi. Köy çok uzakta olduğu için ölü sayısını doğrulamak zor, kaynaklar farklı rakamlar veriyor. Saldırılar yüzünden 1.800'den fazla kişi evini terk etti.",
+   "neden": "Ülkenin kuzeyi yaklaşık on yıldır İslam Devleti bağlantılı bir ayaklanmayla boğuşuyor. Hükümet, BM ve Türkiye saldırıları kınadı, ülkedeki İslam Konseyi de başsağlığı diledi.",
+   "k": "BBC News",
+   "u": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
+   "dev": "Mozambik",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "sudankamera",
+   "kat": "Dünya",
+   "onem": 2,
+   "b": "Sudan'da Al Jazeera kameramanı öldürüldü",
+   "o": "Et-Tayyib Hasan, kaldığı otele düzenlenen insansız hava aracı saldırısında hayatını kaybetti.",
+   "ne": "Al Jazeera, Gedaref kentindeki oteli birkaç aracın hedef aldığını ve ekibin kaldığı başka odaların da zarar gördüğünü bildirdi. Otelde yaralananlar da var. Saldırıyı üstlenen olmadı. BBC, orduyla savaşan Hızlı Destek Kuvvetleri'ne görüşünü sordu.",
+   "neden": "Gedaref yakın zamana kadar çatışmalardan büyük ölçüde uzaktı ve yüz binlerce sığınmacıyı barındırıyordu.",
+   "k": "BBC News",
+   "u": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o",
+   "dev": "Sudan",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "woolworths",
+   "kat": "Ekonomi",
+   "onem": 1,
+   "b": "Siber saldırı market devine 1 milyar dolara mal oldu",
+   "o": "Avustralya'nın en büyük market zinciri Woolworths, aralıkta internet satışlarını durdurmuştu.",
+   "ne": "Şirket, 8-30 Aralık arasındaki kaybını 1 milyar Avustralya doları, yani yaklaşık 647 milyon ABD doları olarak açıkladı. Saldırganlar 14 milyon müşterinin bilgilerinin tutulduğu bir veri tabanına girmişti. Mağazalar açık kaldı ama bazı raflar boşaldı.",
+   "neden": "Ülkede son haftalarda birçok şirket ve kamu kurumu benzer saldırılar bildirdi.",
+   "sira": "İnternetten alışverişin ocak sonuna kadar düzelmesi bekleniyor.",
+   "k": "BBC News",
+   "u": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+   "dev": "Woolworths",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "musetti",
+   "kat": "Spor",
+   "onem": 2,
+   "b": "Son anda çağrılan Musetti, Djokovic'i yenip şampiyon oldu",
+   "o": "İtalyan tenisçi, Riyad'daki Six Kings Slam'i ve 6 milyon dolarlık ödülü kazandı.",
+   "ne": "Lorenzo Musetti turnuvaya Alex de Minaur çekilince katıldı. Sırasıyla Medvedev'i, Alcaraz'ı ve finalde Djokovic'i eledi. Finalin ilk setini 6-2 aldı, ikinciyi 7-5 kaybetti, son sette yeniden üstünlük kurdu.",
+   "neden": "Altı oyuncunun yarıştığı gösteri turnuvası dünya sıralamasına puan vermiyor ama tenisin en yüksek ödüllerinden birini dağıtıyor.",
+   "k": "NTV Spor",
+   "u": "https://www.ntv.com.tr/sporskor/nefes-kesen-finalde-musetti-djokovici-devirdi-italyan-rakete-6-milyon-dolarlik-piyango-vurdu-1758051",
+   "dev": "2-1",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "sifre",
+   "kat": "Teknoloji",
+   "onem": 2,
+   "b": "ABD, internette kullanılan bir şifreleme için uyardı",
+   "o": "Ulusal Güvenlik Ajansı, yapay zekâ yüzünden zayıf gördüğü yöntemleri ilk kez açıkça sıraladı.",
+   "ne": "Listenin en yaygın üyesi, birçok internet sitesiyle kullanıcı arasındaki trafiği koruyan P-256. Kurum, kuruluşların daha dayanıklı yöntemlere hızla geçmesini istiyor. Bir yetkili, bunun 2 Aralık'taki uyarının ayrıntısı olduğunu, tehdidin o günden beri büyümediğini söyledi.",
+   "neden": "Şifreleme, mesajlardan kart bilgilerine kadar birçok veriyi koruyor. Google ve Mozilla bu yöntemden uzaklaşmaya başladığını aralık başında duyurmuştu.",
+   "k": "TRT Haber",
+   "u": "https://www.trthaber.com/haber/dunya/nsa-guvenlik-acigi-barindiran-kriptografik-algoritmalari-acikladi-968544.html",
+   "dev": "P-256",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "sgkilac",
+   "kat": "Bilim ve sağlık",
+   "onem": 2,
+   "b": "SGK 11 ilacı daha ödeme kapsamına aldı",
+   "o": "Bunların onu yurt dışından getirilen ilaçlar. Listedeki sekiz ilacın fiyatı da düştü.",
+   "ne": "Karar 31 Aralık'ta Resmî Gazete'de yayımlandı. Yurt içi listeye Xenpozyme adlı ilaç eklendi. Yurt dışı listesine vandetanib, nelarabin ve ixabepilon gibi etken maddeler girdi. Bazı ameliyatlarda kullanılan damar kapama ve kesme aletleri de belirli koşullarla ödenecek.",
+   "neden": "Listeye giren ilaçların bedelini, belirlenen koşullarda hasta yerine SGK karşılıyor.",
+   "sira": "Kalp-damar malzemelerinde birleştirilen yeni liste 1 Ocak'ta uygulanacak.",
+   "k": "Sözcü",
+   "u": "https://www.sozcu.com.tr/sgk-geri-odeme-listesini-guncelledi-11-ilac-kapsama-alindi-8-ilacta-indirim-yapildi-p395073",
+   "dev": "11 ilaç",
+   "ilk": "2026-12-31"
+  },
+  {
+   "id": "gulgecidi",
+   "kat": "Yaşam",
+   "onem": 1,
+   "b": "137 yıllık Gül Geçidi ilk kez hava yüzünden ertelendi",
+   "o": "Kaliforniya'daki yılbaşı geçidi, günlerdir süren fırtına nedeniyle 1 Ocak'ta yapılmayacak.",
+   "ne": "Çiçeklerle kaplı araçların yürüdüğü Pasadena'daki geçit, ABD'de milyonlarca kişi tarafından televizyondan izleniyor. Fırtına eyalette sel baskınlarına ve tahliyelere yol açtı. Aynı gün oynanacak Rose Bowl futbol maçının programı şimdilik değişmedi.",
+   "neden": "Geçit daha önce yalnızca İkinci Dünya Savaşı'nda ve 2021'de, salgın sırasında iptal edilmişti.",
+   "sira": "Düzenleyiciler yeni tarih için 31 Aralık'ta bilgi verecek.",
+   "k": "BBC News",
+   "u": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+   "dev": "137 yıl",
+   "ilk": "2026-12-31"
+  },
   {
    "id": "s400",
    "kat": "Türkiye",
@@ -55,13 +236,13 @@
    "id": "karokul",
    "kat": "Türkiye",
    "onem": 2,
-   "b": "Altı ilde okullara kar tatili",
-   "o": "Kars, Ağrı, Van, Muş, Şırnak ve Hakkâri'de 31 Aralık'ta derslere ara verildi.",
+   "b": "Yedi ilde okullara kar tatili",
+   "o": "Kars, Ağrı, Van, Muş, Şırnak, Hakkâri ve Iğdır'da 31 Aralık'ta derslere ara verildi.",
    "ne": "Kars'ta karar il genelindeki bütün okulları kapsıyor. Hakkâri'de merkez ile Yüksekova'daki okullar kapalı, Çukurca'da ise yalnız taşımalı eğitim durdu. Kararın kapsamı ilden ile değişiyor.",
    "neden": "Valilikler buzlanma, tipi ve ulaşımda aksama uyarısı yapıyor.",
    "k": "TRT Haber",
-   "u": "https://www.trthaber.com/haber/turkiye/6-ilde-egitime-kar-engeli-968507.html",
-   "dev": "6 il",
+   "u": "https://www.trthaber.com/haber/turkiye/7-ilde-egitime-kar-engeli-968507.html",
+   "dev": "7 il",
    "sira": "Kararlar bir günlük. 1 Ocak zaten resmî tatil.",
    "ilk": "2026-12-31"
   },
@@ -186,7 +367,7 @@
   {
    "id": "kuba",
    "kat": "Dünya",
-   "onem": 3,
+   "onem": 2,
    "b": "Küba lideri: İmparatorluğun önünde diz çökmeyeceğiz",
    "o": "Diaz-Canel, ABD saldırısının halkı birleştirdiğini savundu. Trump ise görüşmelerin iyi gittiğini söylüyor.",
    "ne": "Diaz-Canel, vurulan yerin bir bölümünde mutfak eşyası üretildiğini öne sürdü. ABD, hedefte gizlice silah geliştirildiği görüşünde. BM Genel Sekreteri Guterres ve Almanya saldırının uluslararası hukuka uymadığını belirtti, Kolombiya ve Arjantin ise ABD'yi destekledi.",
@@ -934,46 +1115,6 @@
    "dun": 1
   },
   {
-   "id": "istanbulsu",
-   "kat": "Türkiye",
-   "onem": 1,
-   "b": "İstanbul'un barajları iki haftada yüzde 4 azaldı",
-   "o": "İSKİ'ye göre genel doluluk 28 Aralık'ta yüzde 74,03.",
-   "ne": "İki hafta önce oran yüzde 78,17'ydi. Yağışların azalması ve su tüketimi düşüşte etkili oldu. En dolu baraj Darlık, en düşük olan ise Alibey.",
-   "neden": "Kış yağışları, yazın kullanılacak suyu belirliyor.",
-   "k": "NTV",
-   "u": "https://www.ntv.com.tr/turkiye/galeri-2-haftada-yuzde-4luk-dusus-baraj-doluluk-oranlarinda-son-durum-1757642",
-   "dev": "%74",
-   "il": "İstanbul",
-   "tablo": {
-    "baslik": "Baraj doluluğu",
-    "mac": [
-     [
-      "Darlık",
-      "%89,5"
-     ],
-     [
-      "Ömerli",
-      "%79,9"
-     ],
-     [
-      "Terkos",
-      "%76,0"
-     ],
-     [
-      "Büyükçekmece",
-      "%72,2"
-     ],
-     [
-      "Alibey",
-      "%58,6"
-     ]
-    ]
-   },
-   "ilk": "2026-12-28",
-   "dun": 1
-  },
-  {
    "id": "cip",
    "kat": "Ekonomi",
    "onem": 2,
@@ -1020,20 +1161,6 @@
    "k": "TRT Haber",
    "u": "https://www.trthaber.com/haber/ekonomi/bakan-isikhan-duyurdu-iskur-programlarindaki-gunluk-odeme-yuzde-30-artti-968144.html",
    "dev": "1.790 TL",
-   "ilk": "2026-12-28",
-   "dun": 1
-  },
-  {
-   "id": "avm",
-   "kat": "Ekonomi",
-   "onem": 1,
-   "b": "AVM'lere cuma namazı genelgesi",
-   "o": "Namaz saatinde dükkânını kısa süre kapatan işletmelere engel çıkarılamayacak.",
-   "ne": "Ticaret Bakanlığı, bazı AVM'lerin kira sözleşmesini gerekçe gösterip bu talepleri reddettiği yönünde şikâyetler aldığını açıkladı. Genelgeye göre engelleyen yönetimlere idari para cezası verilebilecek.",
-   "neden": "Bakanlık uygulamayı din ve vicdan özgürlüğüne dayandırıyor.",
-   "k": "TRT Haber",
-   "u": "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligindan-avmlere-ibadet-genelgesi-968079.html",
-   "dev": "Genelge",
    "ilk": "2026-12-28",
    "dun": 1
   },
@@ -1418,52 +1545,52 @@
   ]
  ],
  "manset": [
+  "erzurumkaza",
   "s400",
-  "satranc",
+  "iranplan",
   "ateskes",
-  "google",
+  "satranc",
+  "sifre",
   "koordinasyon",
   "yilkelime",
-  "metro",
-  "iss",
-  "mtv"
+  "metro"
  ],
- "sondakika": "ateskes",
+ "sondakika": "erzurumkaza",
  "hava": {
   "İstanbul": [
    [
     "Bugün",
-    3,
+    45,
     11,
-    5,
+    4,
     0
    ],
    [
     "Cuma",
     3,
     14,
-    7,
-    5
+    6,
+    0
    ],
    [
     "Cumartesi",
     3,
-    15,
+    14,
     12,
-    35
+    5
    ],
    [
     "Pazar",
     3,
     15,
-    10,
-    5
+    11,
+    1
    ]
   ],
   "Ankara": [
    [
     "Bugün",
-    2,
+    1,
     5,
     -3,
     0
@@ -1480,20 +1607,20 @@
     3,
     9,
     0,
-    0
+    8
    ],
    [
     "Pazar",
-    2,
-    11,
+    3,
+    12,
     0,
-    4
+    3
    ]
   ],
   "İzmir": [
    [
     "Bugün",
-    1,
+    3,
     14,
     2,
     0
@@ -1501,60 +1628,60 @@
    [
     "Cuma",
     3,
-    17,
-    3,
-    0
+    16,
+    2,
+    3
    ],
    [
     "Cumartesi",
-    3,
-    16,
-    13,
-    10
+    80,
+    15,
+    12,
+    16
    ],
    [
     "Pazar",
     3,
     17,
-    13,
-    6
+    12,
+    3
    ]
   ],
   "Bursa": [
    [
     "Bugün",
     3,
-    12,
-    2,
+    11,
+    1,
     0
    ],
    [
     "Cuma",
     3,
-    16,
-    2,
-    2
+    17,
+    1,
+    0
    ],
    [
     "Cumartesi",
     3,
     18,
-    10,
-    13
+    8,
+    10
    ],
    [
     "Pazar",
     3,
     18,
-    7,
+    8,
     1
    ]
   ],
   "Antalya": [
    [
     "Bugün",
-    2,
-    17,
+    1,
+    16,
     6,
     0
    ],
@@ -1567,17 +1694,17 @@
    ],
    [
     "Cumartesi",
-    61,
+    80,
     15,
-    11,
-    21
+    10,
+    14
    ],
    [
     "Pazar",
     80,
     15,
     12,
-    93
+    91
    ]
   ],
   "Adana": [
@@ -1585,20 +1712,20 @@
     "Bugün",
     3,
     15,
-    5,
+    4,
     0
    ],
    [
     "Cuma",
     2,
     14,
-    4,
+    3,
     0
    ],
    [
     "Cumartesi",
-    61,
-    14,
+    3,
+    15,
     8,
     0
    ],
@@ -1606,21 +1733,21 @@
     "Pazar",
     3,
     16,
-    9,
+    10,
     0
    ]
   ],
   "Konya": [
    [
     "Bugün",
-    2,
-    5,
-    -3,
+    1,
+    4,
+    -4,
     0
    ],
    [
     "Cuma",
-    2,
+    1,
     7,
     -2,
     0
@@ -1628,8 +1755,8 @@
    [
     "Cumartesi",
     45,
-    7,
-    -3,
+    8,
+    -4,
     0
    ],
    [
@@ -1643,7 +1770,7 @@
   "Gaziantep": [
    [
     "Bugün",
-    2,
+    1,
     9,
     2,
     0
@@ -1675,7 +1802,7 @@
     "Bugün",
     2,
     3,
-    -1,
+    -2,
     0
    ],
    [
@@ -1688,7 +1815,7 @@
    [
     "Cumartesi",
     3,
-    5,
+    6,
     -1,
     0
    ],
@@ -1726,7 +1853,7 @@
     "Pazar",
     3,
     19,
-    10,
+    11,
     0
    ]
   ],
@@ -1748,7 +1875,7 @@
    [
     "Cumartesi",
     3,
-    14,
+    13,
     6,
     0
    ],
@@ -1766,13 +1893,13 @@
     3,
     10,
     2,
-    8
+    20
    ],
    [
     "Cuma",
-    3,
+    45,
     8,
-    0,
+    -1,
     0
    ],
    [
@@ -1785,7 +1912,7 @@
    [
     "Pazar",
     45,
-    7,
+    8,
     -1,
     0
    ]
@@ -1795,14 +1922,14 @@
     "Bugün",
     71,
     -4,
-    -11,
-    20
+    -10,
+    18
    ],
    [
     "Cuma",
-    3,
-    -7,
-    -14,
+    45,
+    -6,
+    -12,
     0
    ],
    [
@@ -1815,31 +1942,31 @@
    [
     "Pazar",
     3,
-    -3,
-    -9,
+    -2,
+    -8,
     0
    ]
   ],
   "Van": [
    [
     "Bugün",
-    71,
+    85,
     0,
-    -3,
-    93
+    -2,
+    98
    ],
    [
     "Cuma",
     71,
     -1,
-    -7,
-    40
+    -8,
+    65
    ],
    [
     "Cumartesi",
-    1,
+    3,
     0,
-    -9,
+    -8,
     0
    ],
    [
@@ -2220,6 +2347,12 @@
    "t": "2027-01-29",
    "b": "İmamoğlu'nun diploma davasında sıradaki duruşma",
    "h": "eski-2026-12-28-imamoglu"
+  },
+  {
+   "t": "2027-02-20",
+   "bit": "2027-02-21",
+   "b": "Hâkim ve savcı yardımcılığı yazılı sınavı",
+   "id": "hakimsavci"
   },
   {
    "t": "2027-05-28",
@@ -3460,14 +3593,14 @@
   ]
  ],
  "ara": [
+  "Erzurum",
   "S-400",
   "satranç",
   "yılbaşı",
   "metro",
   "ateşkes",
   "motorin",
-  "Beşiktaş",
-  "sinema"
+  "İran"
  ],
  "piyasatarih": "30 Aralık 2026 kapanışı",
  "premier": {
